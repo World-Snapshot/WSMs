@@ -253,6 +253,11 @@ Some historical commit evidence is retained in private, read-only repositories a
   - Archived record: https://github.com/World-Snapshot/WSMs-private-history/commit/7de1bee39ff75d29ed302906170531a1e5596556
   - Current link: https://github.com/World-Snapshot/WSMs
 
+- **2025 Dec 8:** External paper <a class="timeline-external-paper" href="https://jackailab.github.io/Projects/UnityVideo/">"UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation"</a> first appeared.
+  - Description: This paper unified RGB video and multiple auxiliary modalities within one video diffusion transformer using dynamic task routing, an in-context learner, and a modality-adaptive switcher for estimation, conditioned generation, and joint generation.
+  - First record: https://arxiv.org/abs/2512.07831v1
+  - Current link: https://jackailab.github.io/Projects/UnityVideo/
+
 - **2026 Jan 20:** RF bridge repair training attempt failed.
   - Description: This records the bridge route: separately encode WSG/modal information into latent spaces, then use bridge/repair models to connect or translate between those spaces. After multiple steps of RF bridge repair training, the process required a large amount of memory and later produced black outputs, showing that this route was not a practical solution at that stage.
   - Archived record: https://github.com/World-Snapshot/WSMs-private-history/commit/8288645aae601774d211f947a7e91109c3a1d87a
@@ -308,6 +313,11 @@ Some historical commit evidence is retained in private, read-only repositories a
   - Archived record: https://github.com/World-Snapshot/WSMs-private-history/commit/ce5bba48c2452ce83d31e700080259909429835c
   - Current link: https://github.com/World-Snapshot/WSMs/tree/main/WSM_v1
 
+- **2026 Jun 1:** External project <a class="timeline-external-paper" href="https://comfyui.nomadoor.net/en/notes/flux2-klein-schematic-lora/">"FLUX.2 Klein Schematic LoRA"</a> appeared.
+  - Description: This experiment found that prompt-only switching mixed six schematic vision tasks, then trained one task-specific LoRA for each output on a FLUX.2 Klein 9B image-editing backbone.
+  - First record: https://huggingface.co/nomadoor/flux-2-klein-9B-schematic-lora
+  - Current link: https://comfyui.nomadoor.net/en/notes/flux2-klein-schematic-lora/
+
 - **2026 Jun 14:** Dense large-scale WSG training baseline marked successful.
   - Description: This entry records a successful dense large-scale training baseline. It is an implementation milestone showing that WSG dense training could move beyond isolated tests into a larger training path.
   - Archived record: https://github.com/World-Snapshot/WSMs-private-history/commit/412b8379439b8f8752820665cd8fb9e35a77ec38
@@ -327,6 +337,11 @@ Some historical commit evidence is retained in private, read-only repositories a
   - Description: This entry records the addition of channel-aware visualization support for WSG reader workflows. It helps inspect model behavior across WSG channels rather than only through RGB-style previews.
   - Archived record: https://github.com/World-Snapshot/WSMs-private-history/commit/568a0e7a33a24cd0b2f11daff5500961090e9c5b
   - Current link: https://github.com/World-Snapshot/WSMs/tree/main/WSM_v1
+
+- **2026 Jul 7:** External paper <a class="timeline-external-paper" href="https://arxiv.org/abs/2607.06560">"Vision as Unified Multimodal Generation"</a> first appeared.
+  - Description: This paper introduced SenseNova-Vision, expressing heterogeneous computer-vision tasks through the native text, image, and mixed text-image generation spaces of a unified multimodal model.
+  - First record: https://arxiv.org/abs/2607.06560v1
+  - Current link: https://github.com/OpenSenseNova/SenseNova-Vision
 
 - **2026 Jul 9:** Sparse audio Channel Head adapters and sparse structure training pipeline added.
   - Description: This entry records the sparse-side expansion of WSM training. Sparse audio Channel Head adapters were added, and the sparse structure training pipeline was updated for WSV/WSG structure tasks.
