@@ -697,7 +697,15 @@ def materialize_numeric_wsg(
     array: np.ndarray,
     contract: Mapping[str, Any],
 ) -> np.ndarray:
-    """Map scoped channels back to their global WSG channel positions."""
+    """Map scoped channels back to their global WSG channel positions.
+
+    A scoped channel-111 export is already a dense categorical canvas: valid
+    object pixels contain the category ID and the background contains the WSG
+    mask value.  Training normally derives that canvas from channel 111 plus
+    the full snapshot's channel-3 alpha lane.  Reconstruct the equivalent
+    alpha support here so old portable Paper Demo assets can follow the exact
+    training encoder without requiring their original 256-channel snapshot.
+    """
     expected = contract.get("expected_channels")
     if expected is None:
         return array
@@ -709,6 +717,12 @@ def materialize_numeric_wsg(
     for source_index, channel in enumerate(channel_ids):
         if channel < needed:
             output[..., channel] = array[..., source_index]
+    if 111 in expected and 111 in channel_ids and 3 not in channel_ids:
+        category_plane = np.asarray(output[..., 111])
+        valid = np.isfinite(category_plane) & (category_plane != MASK_VALUE)
+        output[..., 3] = np.where(valid, 1.0, MASK_VALUE).astype(
+            output.dtype, copy=False
+        )
     return output
 
 

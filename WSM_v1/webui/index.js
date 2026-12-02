@@ -508,6 +508,12 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                 .wsm-result { display:block; width:min(100%,500px); aspect-ratio:1 / 1; max-height:500px; object-fit:contain; background:#000; }
                 .wsm-result[hidden] { display: none; }
                 .wsm-empty { color: #9ca7b4; font-size: 13px; padding: 28px; text-align: center; }
+                .wsm-output-stage .wsm-empty {
+                    color: #ffffff !important;
+                    -webkit-text-fill-color: #ffffff !important;
+                    opacity: 1 !important;
+                    font-weight: 600;
+                }
                 .wsm-output-list {
                     margin-top: 10px;
                     padding: 10px;
@@ -615,11 +621,27 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                     margin: 0;
                     overflow: auto;
                     padding: 10px 11px;
-                    color: #c7d2df;
+                    background: #0b1016 !important;
+                    color: #ffffff !important;
+                    -webkit-text-fill-color: #ffffff !important;
+                    opacity: 1 !important;
+                    filter: none !important;
+                    text-shadow: 0 0 1px rgba(255, 255, 255, 0.18);
                     font: 11px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+                    font-weight: 600 !important;
                     white-space: pre-wrap;
                     overflow-wrap: anywhere;
                     tab-size: 4;
+                }
+                .wsm-log-output, .wsm-log-output * {
+                    color: #ffffff !important;
+                    -webkit-text-fill-color: #ffffff !important;
+                    opacity: 1 !important;
+                }
+                .wsm-log-output::selection {
+                    background: #2e6598;
+                    color: #fff;
+                    -webkit-text-fill-color: #fff;
                 }
                 .wsm-error {
                     display: none;
@@ -708,7 +730,6 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                     width: 70%;
                     justify-self: center;
                     box-sizing: border-box;
-                    order: -1;
                     grid-column: 1 / -1;
                     min-width: 0;
                     padding: 20px 20px 22px;
@@ -1127,6 +1148,10 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                 body[data-theme="dark"] #wsm-v1-inference .wsm-graph-legend-panel rect { fill:#121a23; stroke:#3b4856; }
                 body[data-theme="dark"] #wsm-v1-inference .wsm-graph-legend-text { fill:#bdc9d5; }
                 body[data-theme="dark"] #wsm-v1-inference .wsm-empty { color:#8d9baa; }
+                body[data-theme="dark"] #wsm-v1-inference .wsm-output-stage .wsm-empty {
+                    color:#fff !important;
+                    -webkit-text-fill-color:#fff !important;
+                }
             </style>
             <main class="wsm-shell" lang="en">
                 <header class="wsm-topbar">
@@ -1136,7 +1161,7 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                     </div>
                     <div class="wsm-topbar-actions">
                         <input class="wsm-demo-search wsm-head-search" data-role="head-search" type="search"
-                               inputmode="numeric" placeholder="Find Head 38 / 000038"
+                               inputmode="numeric" placeholder="Find a Head (e.g. 38)"
                                aria-label="Find any trained Head by number">
                         <button class="wsm-demo-toggle" data-role="demo-toggle" type="button" hidden>Paper Demo</button>
                         <div class="wsm-status" data-role="catalog-status">Scanning Channel Heads...</div>
@@ -1149,13 +1174,37 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                         <div class="wsm-demo-controls">
                             <select class="wsm-demo-select" data-role="demo-record" aria-label="Paper qualitative example"></select>
                             <input class="wsm-demo-search" data-role="demo-head-search" type="search"
-                                   inputmode="numeric" placeholder="Head 38 / 000038"
+                                   inputmode="numeric" placeholder="Find a Head (e.g. 38)"
                                    aria-label="Find paper example by Head number">
                         </div>
                     </div>
                     <p class="wsm-research-note"><strong>Note:</strong> Each task-specific head was fine-tuned on only a few hundred samples for about 3–5 hours. These heads should be treated as zero-/few-shot models. They may fail on unseen samples or unfamiliar data distributions. For example, some density-estimation heads were trained only on a limited subset of OBJ data and do not yet work on real-world inputs. This is an academic proof-of-concept project.</p>
                 </header>
                 <section class="wsm-workspace">
+                    <div class="wsm-graph-row">
+                        <div class="wsm-graph-head">
+                            <div>
+                                <h3 class="wsm-graph-title">WSG Task Graph <span class="wsm-step">01</span></h3>
+                                <div class="wsm-graph-summary" data-role="graph-summary">Loading the WSG task graph...</div>
+                            </div>
+                            <div class="wsm-graph-actions" aria-label="Task graph selection mode">
+                                <button class="wsm-graph-mode active" data-role="graph-input-mode" type="button" aria-pressed="true">1 · Select input</button>
+                                <button class="wsm-graph-mode" data-role="graph-output-mode" type="button" aria-pressed="false">2 · Select output</button>
+                                <button class="wsm-graph-mode" data-role="graph-reset-layout" type="button" title="Restore the original node arrangement">Reset view</button>
+                            </div>
+                        </div>
+                        <div class="wsm-graph-canvas" data-role="graph-canvas">
+                            <div class="wsm-graph-viewport" data-role="task-graph"></div>
+                            <button class="wsm-canvas-handle top" data-canvas-resize="top" type="button" aria-label="Resize graph canvas height from top"></button>
+                            <button class="wsm-canvas-handle right" data-canvas-resize="right" type="button" aria-label="Resize graph canvas width from right"></button>
+                            <button class="wsm-canvas-handle bottom" data-canvas-resize="bottom" type="button" aria-label="Resize graph canvas height from bottom"></button>
+                            <button class="wsm-canvas-handle left" data-canvas-resize="left" type="button" aria-label="Resize graph canvas width from left"></button>
+                            <button class="wsm-canvas-handle top-left corner" data-canvas-resize="top-left" type="button" aria-label="Scale graph canvas from top left"></button>
+                            <button class="wsm-canvas-handle top-right corner" data-canvas-resize="top-right" type="button" aria-label="Scale graph canvas from top right"></button>
+                            <button class="wsm-canvas-handle bottom-right corner" data-canvas-resize="bottom-right" type="button" aria-label="Scale graph canvas from bottom right"></button>
+                            <button class="wsm-canvas-handle bottom-left corner" data-canvas-resize="bottom-left" type="button" aria-label="Scale graph canvas from bottom left"></button>
+                        </div>
+                    </div>
                     <div class="wsm-pane">
                         <div class="wsm-pane-head"><h3>Input</h3><span class="wsm-step">02</span></div>
                         <div class="wsm-field">
@@ -1219,30 +1268,6 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                             <pre class="wsm-log-output" data-role="inference-log"></pre>
                         </section>
                         <div class="wsm-error" data-role="error"></div>
-                    </div>
-                    <div class="wsm-graph-row">
-                        <div class="wsm-graph-head">
-                            <div>
-                                <h3 class="wsm-graph-title">WSG Task Graph <span class="wsm-step">01</span></h3>
-                                <div class="wsm-graph-summary" data-role="graph-summary">Loading the WSG task graph...</div>
-                            </div>
-                            <div class="wsm-graph-actions" aria-label="Task graph selection mode">
-                                <button class="wsm-graph-mode active" data-role="graph-input-mode" type="button" aria-pressed="true">1 · Select input</button>
-                                <button class="wsm-graph-mode" data-role="graph-output-mode" type="button" aria-pressed="false">2 · Select output</button>
-                                <button class="wsm-graph-mode" data-role="graph-reset-layout" type="button" title="Restore the original node arrangement">Reset view</button>
-                            </div>
-                        </div>
-                        <div class="wsm-graph-canvas" data-role="graph-canvas">
-                            <div class="wsm-graph-viewport" data-role="task-graph"></div>
-                            <button class="wsm-canvas-handle top" data-canvas-resize="top" type="button" aria-label="Resize graph canvas height from top"></button>
-                            <button class="wsm-canvas-handle right" data-canvas-resize="right" type="button" aria-label="Resize graph canvas width from right"></button>
-                            <button class="wsm-canvas-handle bottom" data-canvas-resize="bottom" type="button" aria-label="Resize graph canvas height from bottom"></button>
-                            <button class="wsm-canvas-handle left" data-canvas-resize="left" type="button" aria-label="Resize graph canvas width from left"></button>
-                            <button class="wsm-canvas-handle top-left corner" data-canvas-resize="top-left" type="button" aria-label="Scale graph canvas from top left"></button>
-                            <button class="wsm-canvas-handle top-right corner" data-canvas-resize="top-right" type="button" aria-label="Scale graph canvas from top right"></button>
-                            <button class="wsm-canvas-handle bottom-right corner" data-canvas-resize="bottom-right" type="button" aria-label="Scale graph canvas from bottom right"></button>
-                            <button class="wsm-canvas-handle bottom-left corner" data-canvas-resize="bottom-left" type="button" aria-label="Scale graph canvas from bottom left"></button>
-                        </div>
                     </div>
                 </section>
             </main>
@@ -1434,7 +1459,10 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
 
     async loadDemoManifest() {
         try {
-            const url = new URL("./demo_assets/manifest.json", import.meta.url);
+            const injectedUrl = window.__WSM_DEMO_MANIFEST_URL__;
+            const url = injectedUrl
+                ? new URL(injectedUrl, window.location.href)
+                : new URL("./demo_assets/manifest.json", import.meta.url);
             const response = await fetch(url, {cache: "no-cache"});
             if (!response.ok) throw new Error("HTTP " + response.status);
             const manifest = await response.json();
@@ -1540,6 +1568,19 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
         select.innerHTML = "";
         if (!this.demoManifest) return;
         const records = this.demoHeadSearchRecords();
+        if (!this.activeDemoRecord && (this.task || this.signature)) {
+            const option = document.createElement("option");
+            option.value = "";
+            if (this.compositeRoute) {
+                option.textContent = "Custom graph route · " + this.compositeRoute.label + " · " + this.task.head;
+            } else if (this.task) {
+                option.textContent = "Custom graph selection · " + this.task.head;
+            } else {
+                option.textContent = "Custom graph selection · " + this.signature.label + " · choose output";
+            }
+            option.selected = true;
+            select.appendChild(option);
+        }
         if (!records.length) {
             const option = document.createElement("option");
             option.textContent = "No paper example matches this Head";
@@ -1585,6 +1626,7 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
 
     async setDemoMode(enabled) {
         if (enabled && !this.demoManifest?.records?.length) return;
+        this.showError('');
         this.demoEnabled = Boolean(enabled);
         this.catalog = this.demoEnabled ? this.buildDemoCatalog() : this.fullCatalog;
         this.signature = null;
@@ -1622,6 +1664,7 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
             this.showError("This paper example is not available in the current task registry.");
             return;
         }
+        this.showError('');
         const headSearch = this.$("demo-head-search");
         if (headSearch?.value.trim()) {
             const selectedIsVisible = this.demoHeadSearchRecords().some(item => item.id === record.id);
@@ -1654,6 +1697,11 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
     }
 
     demoAssetUrl(asset) {
+        const injectedRoot = window.__WSM_DEMO_ASSET_ROOT_URL__;
+        if (injectedRoot) {
+            const root = new URL(injectedRoot, window.location.href);
+            return new URL(String(asset || "").replace(/^\/+/, ""), root).href;
+        }
         return new URL(asset, this.demoManifestUrl).href;
     }
 
@@ -1732,7 +1780,9 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
             }
         }
         const nextSignature = this.catalog.input_signatures.find(item => item.id === id) || null;
+        this.showError('');
         const changed = this.signature?.id !== nextSignature?.id;
+        this.activeDemoRecord = null;
         this.signature = nextSignature;
         this.task = null;
         this.compositeRoute = null;
@@ -1743,8 +1793,10 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
             this.demoLatentInputs.clear();
             this.selfPreprocessorInputs.clear();
         }
+        this.$('demo-head-search').value = '';
         this.$('signature-search').value = '';
         this.$('signature-picker').classList.remove('open');
+        this.renderDemoSelector();
         this.renderSignatures();
         this.renderUploads();
         this.renderTasks(autoSelectTask);
@@ -2278,6 +2330,13 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
     }
 
     selectCompositeFromGraph(taskId) {
+        if (this.demoEnabled) {
+            this.showError(
+                'Chain of Visual is a custom live route. Exit Paper Demo before selecting it; ' +
+                'Paper Demo only runs the exact route and assets of the selected paper example.'
+            );
+            return;
+        }
         const task = this.catalog.tasks.find(item => item.id === taskId);
         if (!task || !task.supported) {
             this.showError('This Chain of Visual route has no runnable RGB estimation Head.');
@@ -2309,7 +2368,12 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
         this.$('signature-search').value = '';
         this.$('signature-picker').classList.remove('open');
         this.$('task-search').value = '';
+        this.$('demo-head-search').value = '';
+        this.$('prompt').value = '';
         this.$('prompt').readOnly = false;
+        this.$('steps').value = 10;
+        this.$('size').value = 480;
+        this.$('seed').value = 20260812 + Number(task.index || 0);
         this.renderDemoSelector();
         this.renderSignatures();
         this.renderUploads();
@@ -2378,6 +2442,7 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
             this.showError('The selected graph edge does not map to a configured Channel Head.');
             return;
         }
+        this.showError('');
         this.compositeRoute = null;
         if (this.demoEnabled) {
             const demoRecord = this.demoRecordsForTask(task.id)[0];
@@ -2451,6 +2516,7 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
         holder.querySelectorAll('[data-task]').forEach(button => {
             button.addEventListener('click', () => {
                 const selectedTask = tasks.find(task => task.id === button.dataset.task);
+                this.showError('');
                 if (this.demoEnabled) {
                     const demoRecord = this.demoRecordsForTask(selectedTask?.id)[0];
                     if (demoRecord) this.activateDemoRecord(demoRecord.id);
@@ -2631,6 +2697,23 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
         const result = this.$('result');
         const empty = this.$('empty');
         this.showError('');
+        if (!this.task) {
+            this.showError('Select an output Head before running inference.');
+            return;
+        }
+        if (this.demoEnabled && (!this.activeDemoRecord || this.compositeRoute)) {
+            this.showError(
+                'Paper Demo has no active paper example. Select a paper example, or exit Paper Demo for custom inference.'
+            );
+            return;
+        }
+        if (this.compositeRoute && this.compositeRoute.taskId !== this.task.id) {
+            this.compositeRoute = null;
+            this.renderCheckpoint();
+            this.updateRunState();
+            this.showError('The graph route changed while the output Head was being selected. Please confirm the output and run again.');
+            return;
+        }
         button.disabled = true;
         button.textContent = this.compositeRoute ? 'Running two stages...' : 'Running...';
         empty.hidden = false;
@@ -2671,10 +2754,16 @@ export default class WSMInferencePlugin extends ControlWavePlugin {
                         || this.signature?.inputs?.includes('caption')
                         || (this.demoEnabled && this.activeDemoRecord?.exact_prompt_only)
                     ),
-                    paper_demo: Boolean(this.demoEnabled),
+                    paper_demo: Boolean(this.demoEnabled && this.activeDemoRecord && !this.compositeRoute),
+                    paper_demo_id: this.demoEnabled && this.activeDemoRecord && !this.compositeRoute
+                        ? this.activeDemoRecord.id
+                        : '',
                     paper_output_view: this.demoEnabled
                         ? (this.activeDemoRecord?.paper_output_view || "native")
                         : "",
+                    paper_framing: this.demoEnabled
+                        ? (this.activeDemoRecord?.framing || {})
+                        : {},
                     steps: Number(this.$('steps').value),
                     size: Number(this.$('size').value),
                     seed: Number(this.$('seed').value),

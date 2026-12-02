@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "title": "WSM v1 paper demo",
   "description": "Locked raw inputs, exact latent caches, and display-only WSG Reader visualizations for Figures 14--39.",
   "paper_figures": [
@@ -48,7 +48,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5625,
+        "center_y": 0.375,
+        "crop_scale": 0.75,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.11232223620860549,
+        "acceptable": true,
+        "anchor": "results/target_32-33/estimation_or_reconstruction/Channel_Head_000001/20260809_231811_q_20260809-161033_step0001740_e482145fd3ee/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_526435_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_00/condition.png"
+      }
     },
     {
       "id": "fig14_row02_h000578_t0-2_s022_a3dc81fa",
@@ -89,7 +98,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0007581628998800639,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000578/20260716_103100_sm_20260716-021750_step0000420_7444f1615539/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_032906_525714_pid25436_gpu1/pseudo-visualization-inference/benchmark/sample_22/reference.png"
+      }
     },
     {
       "id": "fig14_row03_h000275_t40_s000_bd188f21",
@@ -122,7 +140,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig14_row04_h000157_t36-38_s001_8c6e0c9a",
@@ -163,7 +192,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5208333333333334,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.019730749293593773,
+        "acceptable": true,
+        "anchor": "results/target_36-38/inverse_rendering/Channel_Head_000157/20260809_231858_q_20260809-161033_step0001040_e8ff2302f2d9/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_033846_600208_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_01/first_condition.png"
+      }
     },
     {
       "id": "fig15_row01_h000001_t32-33_s000_aa72fb1b",
@@ -196,7 +234,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5625,
+        "center_y": 0.375,
+        "crop_scale": 0.75,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.11232223620860549,
+        "acceptable": true,
+        "anchor": "results/target_32-33/estimation_or_reconstruction/Channel_Head_000001/20260809_231811_q_20260809-161033_step0001740_e482145fd3ee/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_526435_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_00/condition.png"
+      }
     },
     {
       "id": "fig15_row02_h000002_t34-35_s003_cfa6752c",
@@ -229,7 +276,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.58125,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.006309555436197216,
+        "acceptable": true,
+        "anchor": "results/target_34-35/estimation_or_reconstruction/Channel_Head_000002/20260809_231814_q_20260809-161033_step0001800_8b49771aa227/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_408781_pid25303_gpu1/pseudo-visualization-inference/benchmark/sample_03/condition.png"
+      }
     },
     {
       "id": "fig15_row03_h000003_t36-38_s020_d7b76798",
@@ -262,7 +318,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00016362243703612237,
+        "acceptable": true,
+        "anchor": "results/target_36-38/estimation_or_reconstruction/Channel_Head_000003/20260809_231823_q_20260809-161033_step0001780_69d1146bf4ea/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_530606_pid25436_gpu1/pseudo-visualization-inference/benchmark/sample_20/condition.png"
+      }
     },
     {
       "id": "fig15_row04_h000004_t39_s017_27408318",
@@ -295,7 +360,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.003305879906270786,
+        "acceptable": true,
+        "anchor": "results/target_39/estimation_or_reconstruction/Channel_Head_000004/20260809_231824_q_20260809-161033_step0001380_c7dd507f3fd3/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_407967_pid25303_gpu2/pseudo-visualization-inference/benchmark/sample_17/condition.png"
+      }
     },
     {
       "id": "fig15_row05_h000005_t40_s013_65610327",
@@ -328,7 +402,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0029456689674819195,
+        "acceptable": true,
+        "anchor": "results/target_40/estimation_or_reconstruction/Channel_Head_000005/20260809_231828_q_20260809-161033_step0002000_36ee6363c927/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_530213_pid25436_gpu2/pseudo-visualization-inference/benchmark/sample_13/condition.png"
+      }
     },
     {
       "id": "fig15_row06_h000006_t41-42_s003_30316f84",
@@ -361,7 +444,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00200507061018602,
+        "acceptable": true,
+        "anchor": "results/target_41-42/estimation_or_reconstruction/Channel_Head_000006/20260809_231828_q_20260809-161033_step0001540_a3492f253496/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_404692_pid25303_gpu3/pseudo-visualization-inference/benchmark/sample_03/condition.png",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig16_row01_h000007_t67-69_s009_2ec273e6",
@@ -394,7 +488,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0065531915621675945,
+        "acceptable": true,
+        "anchor": "results/target_67-69/estimation_or_reconstruction/Channel_Head_000007/20260809_231831_q_20260809-161033_step0000960_b57869b59aef/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_530115_pid25436_gpu3/pseudo-visualization-inference/benchmark/sample_09/condition.png"
+      }
     },
     {
       "id": "fig16_row02_h000008_t90-92_s018_da2727e1",
@@ -427,7 +530,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.39791666666666664,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.001582013498312214,
+        "acceptable": true,
+        "anchor": "results/target_90-92/estimation_or_reconstruction/Channel_Head_000008/20260809_231833_q_20260809-161033_step0001940_14995fc4cb7b/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_403624_pid25303_gpu4/pseudo-visualization-inference/benchmark/sample_18/condition.png"
+      }
     },
     {
       "id": "fig16_row03_h000009_t99-101_s015_7dc16e0a",
@@ -460,7 +572,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "results/target_99-101/estimation_or_reconstruction/Channel_Head_000009/20260809_231834_q_20260809-161033_step0001860_39d0ee0e1224/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_530293_pid25436_gpu4/pseudo-visualization-inference/benchmark/sample_15/condition.png"
+      }
     },
     {
       "id": "fig16_row04_h000012_t122-124_s004_f0ad15df",
@@ -493,7 +614,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "results/target_122-124/estimation_or_reconstruction/Channel_Head_000012/20260726_021806_sm_20260725-191014_step0000500_f1efac09d5b1/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_407215_pid25303_gpu6/pseudo-visualization-inference/benchmark/sample_04/condition.png"
+      }
     },
     {
       "id": "fig16_row05_h000010_t103_s012_c587b97b",
@@ -526,7 +656,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "results/target_103/estimation_or_reconstruction/Channel_Head_000010/20260809_231840_q_20260809-161033_step0001980_bc3173ed73a4/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_410558_pid25303_gpu5/pseudo-visualization-inference/benchmark/sample_12/condition.png"
+      }
     },
     {
       "id": "fig16_row06_custom_h000000_step1000_mp100_vest_042735",
@@ -559,7 +698,15 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true
+      }
     },
     {
       "id": "fig17_row01_h000013_t126_s000_01a09ef5",
@@ -592,7 +739,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_126/estimation_or_reconstruction/Channel_Head_000013/20260722_002535_sm_20260721-170912_step0000480_71c60117c404/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022422_547366_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row02_h000014_t127_s000_29c7335d",
@@ -625,7 +781,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_127/estimation_or_reconstruction/Channel_Head_000014/20260722_002545_sm_20260721-170912_step0000500_93e181a63f68/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022422_548353_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row03_h000015_t128_s000_effbe156",
@@ -658,7 +823,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.2520833333333333,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.043509232762902354,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_128/estimation_or_reconstruction/Channel_Head_000015/20260722_002433_sm_20260721-170912_step0000500_368fa185dd20/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022422_547819_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row04_h000016_t129_s000_7949704b",
@@ -691,7 +865,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.22083333333333333,
+        "center_y": 0.44583333333333336,
+        "crop_scale": 0.35833333333333334,
+        "black_bar_fraction": 0.015625,
+        "content_center_distance": 0.04279053451757472,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_129/estimation_or_reconstruction/Channel_Head_000016/20260722_002443_sm_20260721-170912_step0000500_ee8e6b6b0bb8/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022422_547109_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row05_h000017_t130_s000_0641b8f8",
@@ -724,7 +907,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_130/estimation_or_reconstruction/Channel_Head_000017/20260722_002453_sm_20260721-170912_step0000480_1451714912a2/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022422_548971_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row06_h000020_t133_s000_2f6a953d",
@@ -757,7 +949,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.178125,
+        "center_y": 0.7072916666666667,
+        "crop_scale": 0.35625,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.008872516529714472,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_133/estimation_or_reconstruction/Channel_Head_000020/20260722_002523_sm_20260721-170912_step0000480_0785d521942a/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022603_172113_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig17_row07_h000021_t134_s000_9ea35f88",
@@ -790,7 +991,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_134/estimation_or_reconstruction/Channel_Head_000021/20260722_002533_sm_20260721-170912_step0000400_218e40992f30/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022603_419206_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig18_row01_h000025_t144-146_s003_e03cbd0e",
@@ -823,7 +1033,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.178125,
+        "center_y": 0.7072916666666667,
+        "crop_scale": 0.35625,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00892744434754506,
+        "acceptable": true,
+        "anchor": "results/target_144-146/estimation_or_reconstruction/Channel_Head_000025/20260722_031545_sm_20260721-170912_step0000440_40a43274468f/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015701_667626_pid25436_gpu6/pseudo-visualization-inference/benchmark/sample_03/condition.png"
+      }
     },
     {
       "id": "fig18_row02_h000026_t147-149_s003_b44afab2",
@@ -856,7 +1075,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.23541666666666666,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.3541666666666667,
+        "black_bar_fraction": 0.1328125,
+        "content_center_distance": 0.019471313044784333,
+        "acceptable": false,
+        "anchor": "results/target_147-149/estimation_or_reconstruction/Channel_Head_000026/20260722_031556_sm_20260721-170912_step0000440_695f47b42380/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034808_549621_pid25303_gpu1/pseudo-visualization-inference/benchmark/sample_03/condition.png"
+      }
     },
     {
       "id": "fig18_row03_h000027_t150_s000_4e548b5c",
@@ -889,7 +1117,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002428119907277146,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_150/estimation_or_reconstruction/Channel_Head_000027/20260722_031606_sm_20260721-170912_step0000500_71278f2c935a/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022604_310717_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig18_row04_h000029_t154_s000_d3b491db",
@@ -922,7 +1159,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002428119907277146,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_154/estimation_or_reconstruction/Channel_Head_000029/20260722_031626_sm_20260721-170912_step0000500_7be9c246c5bc/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022605_026191_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig18_row05_h000031_t161-163_s000_7d829c68",
@@ -955,7 +1201,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.003394832495653136,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_161-163/estimation_or_reconstruction/Channel_Head_000031/20260722_031636_sm_20260721-170912_step0000500_31be5b04a92b/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022605_351936_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig18_row06_h000032_t164-166_s000_7e950e8e",
@@ -988,7 +1243,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0021537158130041007,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_164-166/estimation_or_reconstruction/Channel_Head_000032/20260722_043040_sm_20260721-170912_step0000460_7a8a4728819e/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022609_875427_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig18_row07_h000033_t167_s000_ff430d4c",
@@ -1021,7 +1285,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.000495797978301927,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_167/estimation_or_reconstruction/Channel_Head_000033/20260722_043051_sm_20260721-170912_step0000500_e705a4246cca/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022617_391348_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig19_row01_h000034_t168_s000_932cd974",
@@ -1054,7 +1327,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.004789386534431811,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_168/estimation_or_reconstruction/Channel_Head_000034/20260722_043101_sm_20260721-170912_step0000460_e479bb6ae4a4/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022742_365165_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig19_row02_h000035_t169_s000_b7326985",
@@ -1087,7 +1369,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.005361253877066623,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_169/estimation_or_reconstruction/Channel_Head_000035/20260722_043111_sm_20260721-170912_step0000480_ca831fea2055/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022743_726493_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig19_row03_h000036_t170-172_s000_853068ec",
@@ -1120,7 +1411,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.004934528212339782,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_170-172/estimation_or_reconstruction/Channel_Head_000036/20260722_043121_sm_20260721-170912_step0000440_2a30b6f6457e/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022744_178150_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/condition.png"
+      }
     },
     {
       "id": "fig19_row04_h000037_t173_s018_8a93e0fc",
@@ -1153,7 +1453,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0015643517901659594,
+        "acceptable": true,
+        "anchor": "results/target_173/estimation_or_reconstruction/Channel_Head_000037/20260722_043131_sm_20260721-170912_step0000380_8b9b01453681/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034954_430671_pid25303_gpu5/pseudo-visualization-inference/benchmark/sample_18/condition.png"
+      }
     },
     {
       "id": "fig20_row01_h000000_t3_s002_ca781aaf",
@@ -1186,7 +1495,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00243380988338022,
+        "acceptable": true,
+        "anchor": "results/target_3/estimation_or_reconstruction/Channel_Head_000000/20260722_002435_sm_20260721-170912_step0000500_fa8199de2e43/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034416_402291_pid25303_gpu0/pseudo-visualization-inference/benchmark/sample_02/condition.png"
+      }
     },
     {
       "id": "fig20_row02_h000011_t111_s004_2e1c82a6",
@@ -1219,7 +1537,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "results/target_111/estimation_or_reconstruction/Channel_Head_000011/20260812_014549_q_20260811-125703_step0000900_4cb3508e7604/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_536123_pid25436_gpu5/pseudo-visualization-inference/benchmark/sample_04/condition.png"
+      }
     },
     {
       "id": "fig20_row03_h000022_t135_s003_f609ea7d",
@@ -1252,7 +1579,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "results/target_135/estimation_or_reconstruction/Channel_Head_000022/20260722_002543_sm_20260721-170912_step0000500_99de1fc743e6/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034803_754440_pid25303_gpu2/pseudo-visualization-inference/benchmark/sample_03/condition.png"
+      }
     },
     {
       "id": "fig20_row04_h000038_t195_s009_7765989a",
@@ -1285,7 +1621,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00011485557098423581,
+        "acceptable": true,
+        "anchor": "results/target_195/estimation_or_reconstruction/Channel_Head_000038/20260810_181544_q_20260810-103532_step0000900_44e0126b54d8/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015835_875988_pid25436_gpu6/pseudo-visualization-inference/benchmark/sample_09/condition.png"
+      }
     },
     {
       "id": "fig21_row01_h000116_t0-2_s008_8ed33b03",
@@ -1326,7 +1671,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.006278525116818699,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000116/20260716_101652_sm_20260716-021750_step0000420_1df27b1ae0fb/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_032735_372199_pid25436_gpu7/pseudo-visualization-inference/benchmark/sample_08/reference.png"
+      }
     },
     {
       "id": "fig21_row02_h000193_t0-2_s000_3f0b5787",
@@ -1367,7 +1721,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000193/20260716_103010_sm_20260716-021750_step0000440_7f34f73ae21d/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022926_435116_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig21_row03_h000270_t0-2_s000_0df6befe",
@@ -1408,7 +1771,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0022418484918667906,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000270/20260722_053137_sm_20260721-170912_step0000500_9ececd7743c6/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022927_125406_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig21_row04_h000347_t0-2_s000_c53b7d25",
@@ -1449,7 +1821,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.46458333333333335,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.575,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.007931884716580925,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000347/20260716_103030_sm_20260716-021750_step0000500_6685df3b8442/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022930_169876_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig21_row05_h000424_t0-2_s002_f4a2330e",
@@ -1490,7 +1871,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00018242146509608507,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000424/20260716_103040_sm_20260716-021750_step0000440_02719387d2a4/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_032735_489465_pid25436_gpu5/pseudo-visualization-inference/benchmark/sample_02/reference.png"
+      }
     },
     {
       "id": "fig21_row06_h000501_t0-2_s000_14932f04",
@@ -1531,7 +1921,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000501/20260716_103050_sm_20260716-021750_step0000500_29c76e441e1f/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_022947_472383_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig22_row01_h000578_t0-2_s022_a3dc81fa",
@@ -1572,7 +1971,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0007581628998800639,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000578/20260716_103100_sm_20260716-021750_step0000420_7444f1615539/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_032906_525714_pid25436_gpu1/pseudo-visualization-inference/benchmark/sample_22/reference.png"
+      }
     },
     {
       "id": "fig22_row02_h000655_t0-2_s000_aa54a04b",
@@ -1613,7 +2021,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.4791666666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00019317721630223968,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000655/20260722_053147_sm_20260721-170912_step0000500_61b6723d59ed/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023058_076964_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig22_row03_h000732_t0-2_s010_7194fae0",
@@ -1654,7 +2071,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.64375,
+        "center_y": 0.375,
+        "crop_scale": 0.7125,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00096520055323639,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000732/20260716_103120_sm_20260716-021750_step0000460_2dc8c9d728f4/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_032953_311306_pid25436_gpu2/pseudo-visualization-inference/benchmark/sample_10/reference.png"
+      }
     },
     {
       "id": "fig22_row04_h000809_t0-2_s000_4f9e9759",
@@ -1695,7 +2121,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.007974894502868344,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000809/20260718_215929_sm_20260718-141951_step0000420_8721c35b5f20/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023058_555065_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig22_row05_h000963_t0-2_s000_ef94a3f3",
@@ -1736,7 +2171,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0040232992645195,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000963/20260722_053207_sm_20260721-170912_step0000420_015e3486f305/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023135_635086_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig23_row01_h000886_t0-2_s000_0ed20367",
@@ -1777,7 +2221,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.014238017294550969,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_000886/20260811_013150_q_20260810-103532_step0000960_a48bd83cc4e3/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023100_125268_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row02_h001040_t0-2_s000_f22dcb24",
@@ -1818,7 +2271,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001040/20260722_053217_sm_20260721-170912_step0000500_0c1867fc6640/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023135_939176_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row03_h001117_t0-2_s000_c89073c4",
@@ -1859,7 +2321,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2604166666666667,
+        "center_y": 0.3729166666666667,
+        "crop_scale": 0.5125,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.13219374345605742,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001117/20260722_053227_sm_20260721-170912_step0000480_508ada58690e/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023139_198847_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row04_h001194_t0-2_s000_60841613",
@@ -1900,7 +2371,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.22083333333333333,
+        "center_y": 0.44583333333333336,
+        "crop_scale": 0.35833333333333334,
+        "black_bar_fraction": 0.015625,
+        "content_center_distance": 0.04279053451757472,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001194/20260722_053237_sm_20260721-170912_step0000460_68d17b6439fb/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023140_181280_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row05_h001271_t0-2_s000_43d455e2",
@@ -1941,7 +2421,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001271/20260722_053247_sm_20260721-170912_step0000460_159ca7aad788/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023149_480291_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row06_h001348_t0-2_s000_3aa553b2",
@@ -1982,7 +2471,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001348/20260722_020101_sm_20260721-170912_step0000500_2fd095894690/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023232_135106_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig23_row07_h001425_t0-2_s000_b378369c",
@@ -2023,7 +2521,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.15742176483627687,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001425/20260728_162949_queue_channel131_retrain_half_20260728_step0000500_c5254e534ab6/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023304_556508_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row01_h001579_t0-2_s000_d828050c",
@@ -2064,7 +2571,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20833333333333334,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.4166666666666667,
+        "black_bar_fraction": 0.0078125,
+        "content_center_distance": 0.1344203995478424,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001579/20260722_020131_sm_20260721-170912_step0000480_6a4dfca5627a/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023308_828619_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row02_h001656_t0-2_s000_8a75fc65",
@@ -2105,7 +2621,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.265625,
+        "center_y": 0.2552083333333333,
+        "crop_scale": 0.47708333333333336,
+        "black_bar_fraction": 0.0078125,
+        "content_center_distance": 0.10087782023586807,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001656/20260722_020141_sm_20260721-170912_step0000460_1deb02a1bb36/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023309_103210_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row03_h001733_t0-2_s000_b6fbf85b",
@@ -2146,7 +2671,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001733/20260722_020151_sm_20260721-170912_step0000460_44118e33808a/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023311_661470_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row04_h001810_t0-2_s004_209da6b9",
@@ -2187,7 +2721,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001810/20260722_020201_sm_20260721-170912_step0000460_a549d5eda52e/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_033140_493919_pid25436_gpu3/pseudo-visualization-inference/benchmark/sample_04/gt.png"
+      }
     },
     {
       "id": "fig24_row05_h001964_t0-2_s000_f904955c",
@@ -2228,7 +2771,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002428119907277146,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_001964/20260722_013109_sm_20260721-170912_step0000460_bed04810c07c/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023319_947563_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row06_h002041_t0-2_s000_651517d6",
@@ -2269,7 +2821,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002428119907277146,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002041/20260722_013119_sm_20260721-170912_step0000460_086ca6389db4/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023330_347652_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig24_row07_h002118_t0-2_s000_525c2d7b",
@@ -2310,7 +2871,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.20254887609133398,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002118/20260722_013129_sm_20260721-170912_step0000500_67f8c924aafb/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023401_318251_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig25_row01_h002426_t0-2_s022_b2db723a",
@@ -2351,7 +2921,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0003446055212410663,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002426/20260722_013159_sm_20260721-170912_step0000460_e50494f90547/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_052407_549926_pid25303_gpu7/pseudo-visualization-inference/benchmark/sample_22/gt.png"
+      }
     },
     {
       "id": "fig25_row02_h002503_t0-2_s015_082666c6",
@@ -2392,7 +2971,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0003106779507817691,
+        "acceptable": true,
+        "anchor": "results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002503/20260722_013209_sm_20260721-170912_step0000440_b490ee8246ad/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_033207_612499_pid25436_gpu7/pseudo-visualization-inference/benchmark/sample_15/gt.png"
+      }
     },
     {
       "id": "fig25_row03_h002580_t0-2_s000_dda9ced0",
@@ -2433,7 +3021,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00017525092521668552,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002580/20260722_013219_sm_20260721-170912_step0000440_c41da20f7210/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023436_008934_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig25_row04_h002657_t0-2_s000_8a81a5de",
@@ -2474,7 +3071,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0023182057382367277,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002657/20260722_060105_sm_20260721-170912_step0000460_01f19a85d0fd/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023436_158474_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig25_row05_h002734_t0-2_s000_95eb35ba",
@@ -2515,7 +3121,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.003431505649122238,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002734/20260722_060115_sm_20260721-170912_step0000440_a676cc157464/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023439_118047_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig26_row01_h002811_t0-2_s000_e00c6677",
@@ -2556,7 +3171,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3125,
+        "center_y": 0.3125,
+        "crop_scale": 0.625,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0005052453401517137,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002811/20260722_060125_sm_20260721-170912_step0000420_2dc24a0fa72e/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023439_837729_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig26_row02_h002888_t0-2_s000_79ebac95",
@@ -2597,7 +3221,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0021370236162783895,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002888/20260722_060135_sm_20260721-170912_step0000440_a53980ea0351/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023441_874613_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/gt.png"
+      }
     },
     {
       "id": "fig26_row03_h002965_t0-2_s000_fa557ccc",
@@ -2638,7 +3271,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.025764872639535114,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_0-2/conditional_control_plus_narrow_generation/Channel_Head_002965/20260811_014500_q_20260810-103532_step0000940_bbcd13f88f10/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023451_389015_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/reference.png"
+      }
     },
     {
       "id": "fig27_row01_h000119_t36-38_s004_893addbc",
@@ -2671,7 +3313,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig27_row02_h000197_t39_s000_ec08ec1c",
@@ -2704,7 +3357,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig27_row03_h000275_t40_s000_bd188f21",
@@ -2737,7 +3401,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig27_row04_h000353_t41-42_s001_b434b647",
@@ -2770,7 +3445,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig27_row05_h000426_t32-33_s000_dc6445c6",
@@ -2803,7 +3489,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig27_row06_h000505_t36-38_s020_c4975abe",
@@ -2836,7 +3533,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row01_h000431_t67-69_s002_960ea3ac",
@@ -2869,7 +3577,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row02_h000279_t99-101_s004_3c6fb24e",
@@ -2902,7 +3621,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row03_h000355_t90-92_s019_96f5dfdf",
@@ -2935,7 +3665,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row04_h000582_t36-38_s014_436cb7b8",
@@ -2968,7 +3709,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row05_h000662_t41-42_s004_3ec15119",
@@ -3001,7 +3753,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig28_row06_h000737_t39_s009_f7c57829",
@@ -3034,7 +3797,18 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "bottom_padding_fraction": 0.25,
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig29_row01_h000586_t90-92_s014_1f1f2d28",
@@ -3067,7 +3841,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig29_row02_h000587_t99-101_s023_de98ddec",
@@ -3100,7 +3883,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig29_row03_h000663_t67-69_s023_17d64c98",
@@ -3133,7 +3925,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig29_row04_h000664_t99-101_s019_3c7869aa",
@@ -3166,7 +3967,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig29_row05_h000740_t67-69_s002_7d976b1f",
@@ -3199,7 +4009,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig29_row06_h000741_t90-92_s014_6efe5303",
@@ -3232,7 +4051,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig30_row01_h001055_t128_s000_3ee22fda",
@@ -3265,7 +4093,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig30_row02_h001133_t129_s000_ff77172b",
@@ -3298,7 +4135,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig30_row03_h001208_t126_s000_93f5486b",
@@ -3331,7 +4177,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig30_row04_h001600_t134_s011_841408aa",
@@ -3364,7 +4219,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row01_h002132_t126_s002_33f27040",
@@ -3397,7 +4261,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row02_h002062_t133_s000_739144c9",
@@ -3430,7 +4303,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row03_h001066_t147-149_s008_7f54b024",
@@ -3463,7 +4345,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row04_h001604_t144-146_s000_116b97e3",
@@ -3496,7 +4387,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row05_h000908_t135_s001_e670981d",
@@ -3529,7 +4429,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig31_row06_h001437_t111_s007_cbc65b6b",
@@ -3562,7 +4471,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none"
+      }
     },
     {
       "id": "fig32_row01_h002613_t164-166_s000_a4bd934a",
@@ -3595,7 +4513,17 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.25,
+        "center_y": 0.25,
+        "crop_scale": 0.5,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig32_row02_h002614_t168_s018_ace72772",
@@ -3628,7 +4556,17 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.25,
+        "center_y": 0.25,
+        "crop_scale": 0.5,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig32_row03_h002770_t170-172_s015_d285606d",
@@ -3661,7 +4599,17 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.25,
+        "center_y": 0.25,
+        "crop_scale": 0.5,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig32_row04_h002692_t169_s019_6d16c52c",
@@ -3694,7 +4642,17 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.25,
+        "center_y": 0.25,
+        "crop_scale": 0.5,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "none",
+        "source": "mapping_override"
+      }
     },
     {
       "id": "fig33_row01_h000157_t36-38_s001_8c6e0c9a",
@@ -3735,7 +4693,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5208333333333334,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.019730749293593773,
+        "acceptable": true,
+        "anchor": "results/target_36-38/inverse_rendering/Channel_Head_000157/20260809_231858_q_20260809-161033_step0001040_e8ff2302f2d9/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_033846_600208_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_01/first_condition.png"
+      }
     },
     {
       "id": "fig33_row02_h000235_t39_s000_02a0a5b6",
@@ -3776,7 +4743,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0007401987737959244,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_39/inverse_rendering/Channel_Head_000235/20260809_231920_q_20260809-161033_step0001900_b35eae369c5d/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023508_607302_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig33_row03_h000313_t40_s000_d2734463",
@@ -3817,7 +4793,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.375,
+        "center_y": 0.375,
+        "crop_scale": 0.75,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0008309468369743382,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_40/inverse_rendering/Channel_Head_000313/20260809_231938_q_20260809-161033_step0001960_ea2dda099c6d/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023530_404857_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig33_row04_h000391_t41-42_s012_9fae8201",
@@ -3858,7 +4843,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.4791666666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00020598427525926784,
+        "acceptable": true,
+        "anchor": "results/target_41-42/inverse_rendering/Channel_Head_000391/20260809_232001_q_20260809-161033_step0001920_5aacd488a962/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_035043_829013_pid25436_gpu7/pseudo-visualization-inference/benchmark/sample_12/first_condition.png"
+      }
     },
     {
       "id": "fig33_row05_h000464_t32-33_s000_0815821a",
@@ -3899,7 +4893,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_32-33/inverse_rendering/Channel_Head_000464/20260809_232031_q_20260809-161033_step0001900_5102237b1f51/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023614_964598_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig33_row06_h000543_t36-38_s003_d3cf1966",
@@ -3940,7 +4943,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.4791666666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00020598427525926784,
+        "acceptable": true,
+        "anchor": "results/target_36-38/inverse_rendering/Channel_Head_000543/20260810_065019_q_20260809-161033_step0000720_1cf9cc21950b/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_035503_415600_pid25436_gpu3/pseudo-visualization-inference/benchmark/sample_03/first_condition.png"
+      }
     },
     {
       "id": "fig34_row01_h000469_t67-69_s016_a9c06e20",
@@ -3981,7 +4993,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002617623940695311,
+        "acceptable": true,
+        "anchor": "results/target_67-69/inverse_rendering/Channel_Head_000469/20260810_025045_q_20260809-161033_step0001720_f99b6945cb7f/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_035347_688252_pid25436_gpu7/pseudo-visualization-inference/benchmark/sample_16/first_condition.png"
+      }
     },
     {
       "id": "fig34_row02_h000317_t99-101_s022_061979ed",
@@ -4022,7 +5043,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.005050742405770228,
+        "acceptable": true,
+        "anchor": "results/target_99-101/inverse_rendering/Channel_Head_000317/20260809_231939_q_20260809-161033_step0001240_5541955c3346/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_053749_921954_pid25303_gpu7/pseudo-visualization-inference/benchmark/sample_22/first_condition.png"
+      }
     },
     {
       "id": "fig34_row03_h000393_t90-92_s001_92cde1fa",
@@ -4063,7 +5093,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0022932186927424707,
+        "acceptable": true,
+        "anchor": "results/target_90-92/inverse_rendering/Channel_Head_000393/20260809_232000_q_20260809-161033_step0001980_15c2769d2598/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_035117_659488_pid25436_gpu1/pseudo-visualization-inference/benchmark/sample_01/first_condition.png"
+      }
     },
     {
       "id": "fig34_row04_h000620_t36-38_s000_9d5ecf80",
@@ -4104,7 +5143,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3770833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.03743958289576569,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_36-38/inverse_rendering/Channel_Head_000620/20260810_174720_q_20260810-103532_step0001360_f7fa1ed91f44/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023615_612596_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig34_row05_h000700_t41-42_s012_63539839",
@@ -4145,7 +5193,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.39791666666666664,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.018309404758386515,
+        "acceptable": true,
+        "anchor": "results/target_41-42/inverse_rendering/Channel_Head_000700/20260811_214607_q_20260811-125703_step0001960_414148336a9f/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_055441_002290_pid25303_gpu0/pseudo-visualization-inference/benchmark/sample_12/first_condition.png"
+      }
     },
     {
       "id": "fig34_row06_h000775_t39_s000_88df19fa",
@@ -4186,7 +5243,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_39/inverse_rendering/Channel_Head_000775/20260811_214627_q_20260811-125703_step0001620_75251773f3d1/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023620_283786_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig35_row01_h000624_t90-92_s004_4f98406d",
@@ -4227,7 +5293,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6020833333333333,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0002771342938358924,
+        "acceptable": true,
+        "anchor": "results/target_90-92/inverse_rendering/Channel_Head_000624/20260811_214544_q_20260811-125703_step0001840_cc7071210a08/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_055220_986911_pid25303_gpu4/pseudo-visualization-inference/benchmark/sample_04/first_condition.png"
+      }
     },
     {
       "id": "fig35_row02_h000625_t99-101_s017_359b53a1",
@@ -4268,7 +5343,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128564090247695,
+        "acceptable": true,
+        "anchor": "results/target_99-101/inverse_rendering/Channel_Head_000625/20260811_214544_q_20260811-125703_step0001400_9d3c204ada35/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_035926_070197_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_17/first_condition.png"
+      }
     },
     {
       "id": "fig35_row03_h000701_t67-69_s019_a63f4595",
@@ -4309,7 +5393,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.7166666666666667,
+        "center_y": 0.2833333333333333,
+        "crop_scale": 0.5666666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00832553089171669,
+        "acceptable": true,
+        "anchor": "results/target_67-69/inverse_rendering/Channel_Head_000701/20260810_174744_q_20260810-103532_step0001500_62f30d342637/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_040113_048291_pid25436_gpu5/pseudo-visualization-inference/benchmark/sample_19/first_condition.png"
+      }
     },
     {
       "id": "fig35_row04_h000702_t99-101_s006_2c44bc9f",
@@ -4350,7 +5443,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.6229166666666667,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.01806522464814781,
+        "acceptable": true,
+        "anchor": "results/target_99-101/inverse_rendering/Channel_Head_000702/20260810_174744_q_20260810-103532_step0001960_03e1878f95f9/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_055550_585961_pid25303_gpu3/pseudo-visualization-inference/benchmark/sample_06/first_condition.png"
+      }
     },
     {
       "id": "fig35_row05_h000778_t67-69_s008_ea03aa9c",
@@ -4391,7 +5493,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5208333333333334,
+        "center_y": 0.375,
+        "crop_scale": 0.75,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.006358200938298564,
+        "acceptable": true,
+        "anchor": "results/target_67-69/inverse_rendering/Channel_Head_000778/20260810_174759_q_20260810-103532_step0001720_651bb3df3730/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_055842_716216_pid25303_gpu6/pseudo-visualization-inference/benchmark/sample_08/first_condition.png"
+      }
     },
     {
       "id": "fig35_row06_h000779_t90-92_s007_008b8bb2",
@@ -4432,7 +5543,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.58125,
+        "center_y": 0.3770833333333333,
+        "crop_scale": 0.7541666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.011247996709130936,
+        "acceptable": true,
+        "anchor": "results/target_90-92/inverse_rendering/Channel_Head_000779/20260811_214624_q_20260811-125703_step0001760_a9c6a7a93032/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_040408_402837_pid25436_gpu3/pseudo-visualization-inference/benchmark/sample_07/first_condition.png"
+      }
     },
     {
       "id": "fig36_row01_h001093_t128_s000_d79a5ff1",
@@ -4473,7 +5593,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.22083333333333333,
+        "center_y": 0.44583333333333336,
+        "crop_scale": 0.35833333333333334,
+        "black_bar_fraction": 0.015625,
+        "content_center_distance": 0.04279053451757472,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_128/inverse_rendering/Channel_Head_001093/20260722_193044_sm_20260721-170912_step0000300_ce90b996acc7/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023620_824265_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig36_row02_h001171_t129_s000_294e9698",
@@ -4514,7 +5643,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_129/inverse_rendering/Channel_Head_001171/20260722_103207_sm_20260721-170912_step0000300_2887625a6851/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023621_995097_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig36_row03_h001246_t126_s000_8f94b3bd",
@@ -4555,7 +5693,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.002428119907277146,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_126/inverse_rendering/Channel_Head_001246/20260722_193115_sm_20260721-170912_step0000300_f465a3beecd3/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023659_289961_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig36_row04_h001638_t134_s000_45e54596",
@@ -4596,7 +5743,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20833333333333334,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.4166666666666667,
+        "black_bar_fraction": 0.0078125,
+        "content_center_distance": 0.1344203995478424,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_134/inverse_rendering/Channel_Head_001638/20260725_111651_sm_20260725-020926_step0000300_7511a5cf3cfe/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023819_634579_pid601016_gpu7/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig37_row01_h002170_t126_s000_afafe28a",
@@ -4637,7 +5793,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_126/inverse_rendering/Channel_Head_002170/20260724_214800_sm_20260721-170912_step0000300_979d97651793/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023823_324690_pid601016_gpu6/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig37_row02_h002100_t133_s000_22809a05",
@@ -4678,7 +5843,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.265625,
+        "center_y": 0.2552083333333333,
+        "crop_scale": 0.47708333333333336,
+        "black_bar_fraction": 0.0078125,
+        "content_center_distance": 0.10087782023586807,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_133/inverse_rendering/Channel_Head_002100/20260724_025004_sm_20260721-170912_step0000280_eba2f27e6cd3/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023821_347518_pid601016_gpu4/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig37_row03_h001104_t147-149_s004_477cade4",
@@ -4719,7 +5893,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2604166666666667,
+        "center_y": 0.3729166666666667,
+        "crop_scale": 0.5125,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.13219374345605742,
+        "acceptable": true,
+        "anchor": "results/target_147-149/inverse_rendering/Channel_Head_001104/20260722_100625_sm_20260721-170912_step0000300_79bf8983dffe/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_060736_152977_pid25303_gpu0/pseudo-visualization-inference/benchmark/sample_04/first_condition.png"
+      }
     },
     {
       "id": "fig37_row04_h001642_t144-146_s000_59303403",
@@ -4760,7 +5943,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_144-146/inverse_rendering/Channel_Head_001642/20260722_172102_sm_20260721-170912_step0000300_62dec6fe8503/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023819_861234_pid601016_gpu3/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig37_row05_h000946_t135_s008_6483a794",
@@ -4801,7 +5993,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.128435981487364,
+        "acceptable": true,
+        "anchor": "results/target_135/inverse_rendering/Channel_Head_000946/20260811_034119_q_20260810-103532_step0000700_45f5aa4caf81/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_060418_906978_pid25303_gpu5/pseudo-visualization-inference/benchmark/sample_08/first_condition.png"
+      }
     },
     {
       "id": "fig37_row06_h001475_t111_s003_df4834fa",
@@ -4842,7 +6043,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.22083333333333333,
+        "center_y": 0.44583333333333336,
+        "crop_scale": 0.35833333333333334,
+        "black_bar_fraction": 0.015625,
+        "content_center_distance": 0.04279053451757472,
+        "acceptable": true,
+        "anchor": "results/target_111/inverse_rendering/Channel_Head_001475/20260811_043548_q_20260810-103532_step0000680_5246c48910e6/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_061815_698730_pid25303_gpu1/pseudo-visualization-inference/benchmark/sample_03/first_condition.png"
+      }
     },
     {
       "id": "fig38_row01_h002651_t164-166_s000_a198957d",
@@ -4883,7 +6093,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3104166666666667,
+        "crop_scale": 0.6208333333333333,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.019306229199965098,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_164-166/inverse_rendering/Channel_Head_002651/20260725_030047_sm_20260721-170912_step0000300_e90533cee860/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023826_084096_pid601016_gpu5/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig38_row02_h002652_t168_s000_f8fbaeb4",
@@ -4924,7 +6143,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.005361253877066623,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_168/inverse_rendering/Channel_Head_002652/20260725_030057_sm_20260721-170912_step0000300_2c0f3038a3ae/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023857_660736_pid601016_gpu0/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig38_row03_h002808_t170-172_s000_37b8ff55",
@@ -4965,7 +6193,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0002468286340610531,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_170-172/inverse_rendering/Channel_Head_002808/20260725_023109_sm_20260721-170912_step0000280_ec3944f9a256/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023932_338574_pid601016_gpu1/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig38_row04_h002730_t169_s000_b4535ff3",
@@ -5006,7 +6243,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.3145833333333333,
+        "center_y": 0.3145833333333333,
+        "crop_scale": 0.6291666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 4.316100721396489e-05,
+        "acceptable": true,
+        "anchor": "formal_reader_exact/results/target_169/inverse_rendering/Channel_Head_002730/20260725_053058_sm_20260721-170912_step0000240_dfe00f4e8fb6/m10_n001_s010_seed20260812_tol200_3c277fd3b61f/attempts/20260822_023924_325767_pid601016_gpu2/pseudo-visualization-inference/benchmark/wsg_reader/first_condition.png"
+      }
     },
     {
       "id": "fig39_row01_h000011_t111_s004_2e1c82a6",
@@ -5039,7 +6285,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "results/target_111/estimation_or_reconstruction/Channel_Head_000011/20260812_014549_q_20260811-125703_step0000900_4cb3508e7604/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015251_536123_pid25436_gpu5/pseudo-visualization-inference/benchmark/sample_04/condition.png"
+      }
     },
     {
       "id": "fig39_row02_h000018_t131_s011_190f8788",
@@ -5072,7 +6327,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.2520833333333333,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.043509232762902354,
+        "acceptable": true,
+        "anchor": "results/target_131/estimation_or_reconstruction/Channel_Head_000018/20260722_002503_sm_20260721-170912_step0000440_e49bea4659e2/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034619_531748_pid25303_gpu7/pseudo-visualization-inference/benchmark/sample_11/condition.png"
+      }
     },
     {
       "id": "fig39_row03_h000022_t135_s003_f609ea7d",
@@ -5105,7 +6369,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.2520833333333333,
+        "center_y": 0.5125,
+        "crop_scale": 0.5041666666666667,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.0075574643768755246,
+        "acceptable": true,
+        "anchor": "results/target_135/estimation_or_reconstruction/Channel_Head_000022/20260722_002543_sm_20260721-170912_step0000500_99de1fc743e6/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_034803_754440_pid25303_gpu2/pseudo-visualization-inference/benchmark/sample_03/condition.png"
+      }
     },
     {
       "id": "fig39_row04_h000023_t136_s001_7e55741e",
@@ -5138,7 +6411,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.20729166666666668,
+        "center_y": 0.384375,
+        "crop_scale": 0.41458333333333336,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00243380988338022,
+        "acceptable": true,
+        "anchor": "results/target_136/estimation_or_reconstruction/Channel_Head_000023/20260722_031525_sm_20260721-170912_step0000500_402c1079efc7/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015551_837288_pid25436_gpu0/pseudo-visualization-inference/benchmark/sample_01/condition.png"
+      }
     },
     {
       "id": "fig39_row05_h000038_t195_s009_7765989a",
@@ -5171,7 +6453,16 @@
           "raw_kind": "wsg",
           "visualization_label": "WSG Reader visualization · display only"
         }
-      ]
+      ],
+      "framing": {
+        "center_x": 0.5,
+        "center_y": 0.5,
+        "crop_scale": 1.0,
+        "black_bar_fraction": 0.0,
+        "content_center_distance": 0.00011485557098423581,
+        "acceptable": true,
+        "anchor": "results/target_195/estimation_or_reconstruction/Channel_Head_000038/20260810_181544_q_20260810-103532_step0000900_44e0126b54d8/m10_n024_s010_seed20260812_tol200_ffd7e46c80ef/attempts/20260819_015835_875988_pid25436_gpu6/pseudo-visualization-inference/benchmark/sample_09/condition.png"
+      }
     }
   ]
 }

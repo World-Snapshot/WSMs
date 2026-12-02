@@ -7,7 +7,7 @@ import unittest
 
 import numpy as np
 
-from webui.input_validation import inspect_tensor_input
+from webui.input_validation import inspect_tensor_input, materialize_numeric_wsg
 
 
 class InputValidationTest(unittest.TestCase):
@@ -105,6 +105,20 @@ class InputValidationTest(unittest.TestCase):
         self.assertEqual(
             report["contract"]["training_channel_ranges"],
             {34: [0.25, 80.0], 35: [0.0, 1.0]},
+        )
+
+    def test_scoped_channel111_reconstructs_training_alpha_support(self) -> None:
+        scoped = np.full((8, 8, 1), -1.0, dtype=np.float32)
+        scoped[2:6, 1:7, 0] = 105.0
+        materialized = materialize_numeric_wsg(scoped, {
+            "expected_channels": [111],
+            "channel_ids": [111],
+        })
+        self.assertEqual(materialized.shape, (8, 8, 112))
+        np.testing.assert_array_equal(materialized[..., 111], scoped[..., 0])
+        np.testing.assert_array_equal(
+            materialized[..., 3] > 0,
+            scoped[..., 0] != -1.0,
         )
 
 

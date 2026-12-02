@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Build the distributable ControlWorld demo bundle from paper Figures 14--39."""
 from __future__ import annotations
+import argparse
 import hashlib
 import importlib.util
 import json
+import os
 import tempfile
 import sys
 import zipfile
@@ -13,7 +15,8 @@ import numpy as np
 from PIL import Image
 import torch
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-PAPER_ROOT = PROJECT_ROOT / "paper/evaluation"
+SOURCE_ROOT = Path(os.environ.get("WSM_PAPER_SOURCE_ROOT", PROJECT_ROOT)).resolve()
+PAPER_ROOT = SOURCE_ROOT / "paper/evaluation"
 MANIFEST_ROOT = PAPER_ROOT / "qualitative/manifests"
 SELECTION_PATH = PAPER_ROOT / "configs/paper_selection.json"
 OUTPUT_ROOT = PROJECT_ROOT / "webui/demo_assets"
@@ -29,9 +32,9 @@ RGB_VARIABLE_TOKENS = REFERENCE_TOKENS | {"0-2", "CurrentFrame_RGB_Condition"}
 class RawInputResolver:
     """Use cache metadata to recover the exact raw frame used for evaluation."""
     CACHE_ROOTS = {
-        "dense": PROJECT_ROOT / "data/wsg_flux2_frame_latents_dense_multidataset",
-        "custom": PROJECT_ROOT / "data/mp100_universal_pose_flux2_instance_crop_latents",
-        "xpose": PROJECT_ROOT / "data/xpose_flux2_frame_latents_sample10pct_2frames",
+        "dense": SOURCE_ROOT / "data/wsg_flux2_frame_latents_dense_multidataset",
+        "custom": SOURCE_ROOT / "data/mp100_universal_pose_flux2_instance_crop_latents",
+        "xpose": SOURCE_ROOT / "data/xpose_flux2_frame_latents_sample10pct_2frames",
     }
     # These dense caches were encoded before AVIS WSV archives were rewritten
     # from the historical lexicographic crop-frame order into natural AVIS JSON
@@ -98,7 +101,7 @@ class RawInputResolver:
         if config_value:
             config_path = Path(config_value).expanduser()
             if not config_path.is_absolute():
-                config_path = PROJECT_ROOT / config_path
+                config_path = SOURCE_ROOT / config_path
             if config_path.is_file():
                 normalization = load_json(config_path).get("normalization") or {}
                 source["training_channel_ranges"] = normalization.get("channel_ranges") or {}
@@ -200,10 +203,10 @@ class RawInputResolver:
 
 class ExactPromptResolver:
     """Resolve the exact text condition consumed by formal inference."""
-    DENSE_ROOT = PROJECT_ROOT / "data/wsg_flux2_caption_embeddings_all_datasets"
+    DENSE_ROOT = SOURCE_ROOT / "data/wsg_flux2_caption_embeddings_all_datasets"
     PROMPT_FILES = {
-        "custom": PROJECT_ROOT / "data/mp100_universal_pose_flux2_instance_crop_latents/prompts.pt",
-        "xpose": PROJECT_ROOT / "data/xpose_flux2_frame_latents_sample10pct_2frames/prompts.pt",
+        "custom": SOURCE_ROOT / "data/mp100_universal_pose_flux2_instance_crop_latents/prompts.pt",
+        "xpose": SOURCE_ROOT / "data/xpose_flux2_frame_latents_sample10pct_2frames/prompts.pt",
     }
     def __init__(self) -> None:
         self._dense_index: dict[str, tuple[Path, int]] | None = None
@@ -255,7 +258,7 @@ def resolve_path(value: str, evaluation_root: Path) -> Path | None:
     if not value:
         return None
     if value.startswith("project://"):
-        return PROJECT_ROOT / value.removeprefix("project://")
+        return SOURCE_ROOT / value.removeprefix("project://")
     return evaluation_root / value
 def square_crop(image: Image.Image, framing: dict[str, Any] | None) -> Image.Image:
     """Apply the same framing contract used by the qualitative paper figures."""
@@ -453,7 +456,7 @@ def task_specs() -> dict[tuple[str, int, str, str], str]:
         "custom": "wsg_v1_modalities_custom.json",
     }
     for source, name in config_names.items():
-        entries = load_json(PROJECT_ROOT / "configs" / name).get("wsg_v1", {})
+        entries = load_json(SOURCE_ROOT / "configs" / name).get("wsg_v1", {})
         for head, entry in entries.items():
             condition = entry.get("condition", [])
             if not isinstance(condition, list):
@@ -593,16 +596,70 @@ def build_record(
         "prompt": prompt,
         "exact_prompt_only": has_caption_input,
         "paper_output_view": paper_output_view,
+        # Preserve the exact square crop used by the paper figures.  The
+        # underlying inference still runs on the complete sample; this only
+        # controls the primary Paper Demo presentation.
+        "framing": dict(record.get("framing") or {}),
         "steps": 10,
         "size": 480,
         "seed": 20260812 + int(record["head_index"]),
         "inputs": inputs,
     }
+
+
+def sync_existing_manifest_framing(
+    overview: dict[str, Any], expanded: dict[str, Any]
+) -> None:
+    """Update audited display crops without rebuilding immutable input assets."""
+    source_records = list(overview["main_four_interfaces"])
+    for part in expanded["parts"].values():
+        source_records.extend(part["records"])
+    source_records.extend(overview["categorical_refiner"])
+    framing_by_figure = {
+        str(record["figure_id"]): dict(record.get("framing") or {})
+        for record in source_records
+    }
+    manifest_path = OUTPUT_ROOT / "manifest.json"
+    payload = load_json(manifest_path)
+    missing = []
+    for record in payload.get("records", []):
+        figure_id = str(record["id"]).split("_", 2)[-1]
+        framing = framing_by_figure.get(figure_id)
+        if framing is None:
+            missing.append(figure_id)
+            continue
+        record["framing"] = framing
+    if missing:
+        raise KeyError("Paper framing is missing for: " + ", ".join(missing))
+    if len(payload.get("records", [])) != len(source_records):
+        raise ValueError(
+            "Existing Paper Demo record count does not match the paper manifests"
+        )
+    payload["schema_version"] = 4
+    manifest_path.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    print(json.dumps({
+        "record_count": len(source_records),
+        "framing_records_updated": len(source_records),
+    }, indent=2))
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--framing-only",
+        action="store_true",
+        help="Synchronize audited paper crops into an existing asset manifest.",
+    )
+    args = parser.parse_args()
     overview = load_json(MANIFEST_ROOT / "qualitative_materials.manifest.json")
     expanded = load_json(MANIFEST_ROOT / "expanded_galleries.manifest.json")
+    if args.framing_only:
+        sync_existing_manifest_framing(overview, expanded)
+        return
     selection = load_json(SELECTION_PATH)
-    evaluation_root = PROJECT_ROOT / overview["evaluation_root"]
+    evaluation_root = SOURCE_ROOT / overview["evaluation_root"]
     specs = task_specs()
     raw_resolver = RawInputResolver()
     prompt_resolver = ExactPromptResolver()
@@ -643,7 +700,7 @@ def main() -> None:
             prompt_resolver=prompt_resolver,
         ))
     payload = {
-        "schema_version": 3,
+        "schema_version": 4,
         "title": "WSM v1 paper demo",
         "description": "Locked raw inputs, exact latent caches, and display-only WSG Reader visualizations for Figures 14--39.",
         "paper_figures": [14, 39],

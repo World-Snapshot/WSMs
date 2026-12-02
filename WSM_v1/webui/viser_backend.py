@@ -3,6 +3,7 @@ import base64
 import io
 from collections import deque
 import json
+import math
 import os
 import queue
 import subprocess
@@ -124,6 +125,39 @@ class PluginBackend(PluginBackendBase):
         if not candidate.is_file():
             raise FileNotFoundError(f"Paper Demo latent asset is missing: {value}")
         return candidate
+
+    @staticmethod
+    def _demo_input_path(value: str) -> Path:
+        root = (WEBUI_ROOT / "demo_assets/input_variables").resolve()
+        candidate = (WEBUI_ROOT / "demo_assets" / str(value)).resolve()
+        if candidate.suffix.lower() not in {".wsg", ".npz", ".npy"} or not candidate.is_relative_to(root):
+            raise ValueError("Paper Demo raw asset is outside the published input_variables directory")
+        if not candidate.is_file():
+            raise FileNotFoundError(f"Paper Demo raw asset is missing: {value}")
+        return candidate
+
+    @staticmethod
+    def _paper_demo_record(record_id: str) -> dict[str, Any]:
+        manifest_path = WEBUI_ROOT / "demo_assets/manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        record = next(
+            (item for item in manifest.get("records", []) if str(item.get("id")) == record_id),
+            None,
+        )
+        if record is None:
+            raise ValueError(f"Unknown Paper Demo example: {record_id!r}")
+        framing = dict(record.get("framing") or {})
+        for key, lower, upper, include_lower in (
+            ("center_x", 0.0, 1.0, True),
+            ("center_y", 0.0, 1.0, True),
+            ("crop_scale", 0.0, 1.0, False),
+            ("bottom_padding_fraction", 0.0, 1.0, True),
+        ):
+            value = float(framing.get(key, 0.0 if key == "bottom_padding_fraction" else 1.0))
+            if not math.isfinite(value) or value > upper or (value < lower if include_lower else value <= lower):
+                raise ValueError(f"Paper Demo {record_id} has invalid framing field {key}={value!r}")
+        record["framing"] = framing
+        return record
 
     def handle_validate_input(self, data: dict[str, Any]) -> dict[str, Any]:
         token = str(data.get("token") or "")
@@ -420,6 +454,30 @@ class PluginBackend(PluginBackendBase):
             task = resolve_task(catalog, str(data.get("task_id") or ""), str(data.get("checkpoint") or ""))
             self._append_job_log(job_id, f"[ControlWorld] Selected {task['source']}:{task['head']} → {task['target']}")
             composite = bool(data.get("composite", False))
+            paper_demo = bool(data.get("paper_demo", False))
+            paper_record = None
+            if paper_demo:
+                if composite:
+                    raise ValueError("Paper Demo cannot execute a custom Chain of Visual route")
+                paper_record = self._paper_demo_record(str(data.get("paper_demo_id") or ""))
+                if str(paper_record.get("task_id")) != str(task.get("id")):
+                    raise ValueError(
+                        "Paper Demo task mismatch: the browser selection does not match the server manifest"
+                    )
+                data.update({
+                    "prompt": str(paper_record.get("prompt") or ""),
+                    "exact_prompt_only": bool(paper_record.get("exact_prompt_only", False)),
+                    "paper_output_view": str(paper_record.get("paper_output_view") or "native"),
+                    "paper_framing": dict(paper_record.get("framing") or {}),
+                    "steps": int(paper_record.get("steps") or 10),
+                    "size": int(paper_record.get("size") or 480),
+                    "seed": int(paper_record.get("seed") or 20260812),
+                    "checkpoint": str(task["default_checkpoint"]),
+                })
+                self._append_job_log(
+                    job_id,
+                    f"[ControlWorld] Paper contract locked by server: {paper_record['id']}",
+                )
             supplied = {str(item.get("token")): item for item in data.get("inputs", [])}
             required_inputs = [
                 token for token in task["inputs"]
@@ -445,8 +503,15 @@ class PluginBackend(PluginBackendBase):
             with tempfile.TemporaryDirectory(prefix="wsm_webui_") as temp:
                 temp_dir = Path(temp)
                 worker_inputs = []
+                paper_inputs = {
+                    str(item.get("token")): item
+                    for item in (paper_record or {}).get("inputs", [])
+                }
                 for index, token in enumerate([] if composite else required_inputs):
                     supplied_input = supplied[token]
+                    paper_input = paper_inputs.get(token)
+                    if paper_demo and paper_input is None:
+                        raise ValueError(f"Paper Demo manifest is missing required input {token}")
                     configured_kind = input_kinds.get(token, "wsg")
                     self_preprocess = bool(supplied_input.get("self_preprocess", False))
                     if self_preprocess:
@@ -486,6 +551,12 @@ class PluginBackend(PluginBackendBase):
                         })
                         continue
                     latent_asset = str(supplied_input.get("latent_asset") or "")
+                    if paper_demo and latent_asset:
+                        expected_latent = str(paper_input.get("latent_asset") or "")
+                        if latent_asset != expected_latent:
+                            raise ValueError(
+                                f"Paper Demo latent mismatch for {token}: browser and server manifest disagree"
+                            )
                     filename = Path(str(supplied_input.get("filename") or "input"))
                     suffix = filename.suffix.lower()
                     if configured_kind == "audio":
@@ -505,12 +576,15 @@ class PluginBackend(PluginBackendBase):
                         job_id,
                         f"[ControlWorld] Preparing {'LATENT CACHE' if latent_asset else kind.upper()} input {token}",
                     )
-                    path = temp_dir / f"input_{index:02d}{suffix}"
-                    self._decode_data_url(
-                        str(supplied_input.get("data_url") or ""),
-                        path,
-                        max_bytes=512 * 1024 * 1024 if kind == "wsg" else 32 * 1024 * 1024,
-                    )
+                    if paper_demo:
+                        path = self._demo_input_path(str(paper_input.get("raw_asset") or ""))
+                    else:
+                        path = temp_dir / f"input_{index:02d}{suffix}"
+                        self._decode_data_url(
+                            str(supplied_input.get("data_url") or ""),
+                            path,
+                            max_bytes=512 * 1024 * 1024 if kind == "wsg" else 32 * 1024 * 1024,
+                        )
                     if latent_asset:
                         self._demo_latent_path(latent_asset)
                         report = {
@@ -558,10 +632,14 @@ class PluginBackend(PluginBackendBase):
                     "inputs": worker_inputs,
                     "prompt": str(data.get("prompt") or ""),
                     "exact_prompt_only": bool(data.get("exact_prompt_only", False)),
-                    "paper_demo": bool(data.get("paper_demo", False)) and not composite,
+                    "paper_demo": paper_demo,
                     "paper_output_view": (
                         str(data.get("paper_output_view") or "native")
-                        if bool(data.get("paper_demo", False)) and not composite else ""
+                        if paper_demo else ""
+                    ),
+                    "paper_framing": (
+                        dict(data.get("paper_framing") or {})
+                        if paper_demo else {}
                     ),
                     "target": task["target"],
                     "steps": int(data.get("steps") or 10),

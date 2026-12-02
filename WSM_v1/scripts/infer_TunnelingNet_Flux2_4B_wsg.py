@@ -247,6 +247,44 @@ def image_tensor(path: Path, size: int) -> torch.Tensor:
     return torch.from_numpy(array).permute(2, 0, 1).unsqueeze(0)
 
 
+def apply_paper_framing(
+    source: str | Path,
+    destination: str | Path,
+    framing: Mapping[str, Any] | None,
+) -> Path:
+    """Apply the paper gallery's audited crop without changing inference input."""
+    source = Path(source)
+    destination = Path(destination)
+    with Image.open(source) as opened:
+        image = opened.convert("RGB")
+    width, height = image.size
+    framing = dict(framing or {})
+    bottom_padding = max(
+        0,
+        min(
+            height,
+            int(round(height * float(framing.get("bottom_padding_fraction", 0.0)))),
+        ),
+    )
+    shift = bottom_padding // 2
+    if shift:
+        recentered = Image.new(image.mode, image.size)
+        recentered.paste(image.crop((0, height - shift, width, height)), (0, 0))
+        recentered.paste(image.crop((0, 0, width, height - shift)), (0, shift))
+        image = recentered
+    side = max(
+        1,
+        int(round(min(width, height) * float(framing.get("crop_scale", 1.0)))),
+    )
+    center_x = float(framing.get("center_x", 0.5)) * width
+    center_y = float(framing.get("center_y", 0.5)) * height
+    left = max(0, min(width - side, int(round(center_x - side / 2))))
+    top = max(0, min(height - side, int(round(center_y - side / 2))))
+    crop = image.crop((left, top, left + side, top + side))
+    crop.resize((width, height), Image.Resampling.LANCZOS).save(destination)
+    return destination
+
+
 def encode_audio_for_refiner(selector_runtime, path: Path) -> torch.Tensor:
     """Encode uploaded WAV with the exact AST contract stored by Head 010."""
     adapter_dir = PROJECT_ROOT / "third_party/ScoreHMR/wsm_adapters"
@@ -461,7 +499,7 @@ def select_reader_image(records: list[dict[str, str]], target: str) -> dict[str,
         "34-35": "metricdepth",
     }.get(target, "")
 
-    def score(record: dict[str, str]) -> tuple[int, int, int, int, str]:
+    def score(record: dict[str, str]) -> tuple[int, int, int, int]:
         path = Path(record["path"])
         lowered = path.as_posix().lower()
         name = path.name.lower()
@@ -470,7 +508,6 @@ def select_reader_image(records: list[dict[str, str]], target: str) -> dict[str,
             int(name.endswith("_vis.png")),
             int("overlay" not in name),
             int(name != "summary.png"),
-            record["label"],
         )
 
     return max(records, key=score)
@@ -720,8 +757,36 @@ def generate(module, model, request: dict[str, Any], output_path: Path) -> list[
                 log(f"Selected formal paper WSG reader output: {selected['label']}")
             else:
                 log(f"Selected WSG reader output: {selected['label']}")
+        framed_record = None
+        paper_framing = request.get("paper_framing")
+        if paper_demo and isinstance(paper_framing, Mapping) and paper_framing:
+            full_frame_path = paper_path if use_native_paper else Path(selected["path"])
+            framed_path = output_path.parent / "paper_framed_result.png"
+            apply_paper_framing(full_frame_path, framed_path, paper_framing)
+            shutil.copy2(framed_path, output_path)
+            paper_record["selected"] = False
+            for record in records:
+                record["selected"] = False
+            framed_record = {
+                "label": "Paper-framed inference view",
+                "path": str(framed_path.resolve()),
+                "filename": framed_path.name,
+                "selected": True,
+            }
+            log("Applied the audited paper framing to the primary result")
         log(f"WSG reader produced {len(records)} viewable image(s)")
-        return [paper_record] + records + refiner_records
+        output_records = ([framed_record] if framed_record else []) + [paper_record] + records + refiner_records
+        # The category-refined native image is also the formal paper view.
+        # Avoid presenting the exact same file twice under different buttons.
+        unique_records = []
+        seen_paths = set()
+        for record in output_records:
+            record_path = str(Path(record["path"]).resolve())
+            if record_path in seen_paths:
+                continue
+            seen_paths.add(record_path)
+            unique_records.append(record)
+        return unique_records
     except Exception as exc:
         log(f"WSG reader failed; using pseudo-RGB fallback: {type(exc).__name__}: {exc}")
         result = (
