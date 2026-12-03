@@ -1,0 +1,526 @@
+{
+  "dense:Channel_Head_000001": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000001.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000001: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000002": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000002.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000002: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000003": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000003.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000003: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000004": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000004.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000004: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000005": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000005.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000005: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000006": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000006.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000006: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000007": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000007.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000007: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000008": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000008.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000008: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000009": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000009.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000009: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000012": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000012.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000012: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000010": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000010.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000010: input, prediction, ground truth, and encoding annotation"
+  },
+  "custom:Channel_Head_000000": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/custom_Channel_Head_000000.webp",
+    "alt": "Qualitative evaluation for custom:Channel_Head_000000: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000013": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000013.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000013: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000014": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000014.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000014: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000015": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000015.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000015: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000016": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000016.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000016: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000017": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000017.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000017: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000020": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000020.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000020: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000021": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000021.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000021: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000025": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000025.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000025: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000026": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000026.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000026: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000027": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000027.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000027: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000029": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000029.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000029: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000031": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000031.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000031: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000032": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000032.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000032: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000033": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000033.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000033: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000034": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000034.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000034: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000035": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000035.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000035: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000036": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000036.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000036: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000037": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000037.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000037: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000000": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000000.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000000: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000011": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000011.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000011: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000022": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000022.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000022: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000038": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000038.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000038: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000116": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000116.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000116: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000193": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000193.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000193: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000270": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000270.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000270: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000347": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000347.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000347: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000424": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000424.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000424: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000501": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000501.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000501: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000578": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000578.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000578: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000655": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000655.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000655: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000732": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000732.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000732: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000809": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000809.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000809: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000963": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000963.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000963: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000886": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000886.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000886: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001040": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001040.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001040: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001117": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001117.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001117: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001194": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001194.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001194: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001271": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001271.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001271: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001348": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001348.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001348: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001425": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001425.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001425: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001579": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001579.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001579: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001656": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001656.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001656: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001733": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001733.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001733: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001810": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001810.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001810: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001964": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001964.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001964: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002041": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002041.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002041: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002118": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002118.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002118: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002426": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002426.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002426: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002503": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002503.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002503: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002580": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002580.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002580: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002657": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002657.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002657: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002734": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002734.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002734: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002811": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002811.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002811: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002888": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002888.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002888: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002965": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002965.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002965: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000119": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000119.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000119: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000197": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000197.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000197: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000275": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000275.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000275: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000353": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000353.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000353: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000426": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000426.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000426: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000505": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000505.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000505: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000431": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000431.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000431: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000279": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000279.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000279: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000355": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000355.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000355: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000582": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000582.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000582: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000662": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000662.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000662: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000737": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000737.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000737: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000586": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000586.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000586: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000587": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000587.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000587: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000663": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000663.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000663: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000664": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000664.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000664: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000740": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000740.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000740: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000741": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000741.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000741: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001055": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001055.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001055: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001133": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001133.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001133: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001208": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001208.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001208: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001600": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001600.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001600: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002132": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002132.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002132: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002062": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002062.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002062: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001066": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001066.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001066: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001604": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001604.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001604: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000908": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000908.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000908: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001437": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001437.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001437: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002613": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002613.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002613: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002614": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002614.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002614: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002770": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002770.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002770: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002692": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002692.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002692: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000157": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000157.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000157: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000235": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000235.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000235: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000313": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000313.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000313: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000391": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000391.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000391: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000464": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000464.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000464: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000543": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000543.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000543: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000469": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000469.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000469: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000317": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000317.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000317: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000393": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000393.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000393: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000620": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000620.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000620: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000700": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000700.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000700: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000775": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000775.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000775: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000624": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000624.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000624: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000625": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000625.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000625: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000701": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000701.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000701: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000702": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000702.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000702: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000778": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000778.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000778: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000779": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000779.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000779: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001093": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001093.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001093: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001171": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001171.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001171: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001246": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001246.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001246: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001638": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001638.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001638: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002170": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002170.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002170: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002100": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002100.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002100: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001104": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001104.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001104: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001642": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001642.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001642: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_000946": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_000946.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_000946: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_001475": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_001475.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_001475: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002651": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002651.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002651: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002652": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002652.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002652: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002808": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002808.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002808: input, prediction, ground truth, and encoding annotation"
+  },
+  "dense:Channel_Head_002730": {
+    "asset": "assets/v1/static/images/wsm_v1/task_examples/dense_Channel_Head_002730.webp",
+    "alt": "Qualitative evaluation for dense:Channel_Head_002730: input, prediction, ground truth, and encoding annotation"
+  }
+}

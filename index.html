@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23eef0f2%27/%3E%3Ctext x=%2716%27 y=%2726%27 font-family=%27-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif%27 font-size=%2726%27 font-weight=%27500%27 text-anchor=%27middle%27 fill=%27%23202122%27%3EW%3C/text%3E%3C/svg%3E">
     <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23eef0f2%27/%3E%3Ctext x=%2716%27 y=%2726%27 font-family=%27-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif%27 font-size=%2726%27 font-weight=%27500%27 text-anchor=%27middle%27 fill=%27%23202122%27%3EW%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="./assets/v1/static/styles.css?v=20261121-region-footnotes1">
+    <link rel="stylesheet" href="./assets/v1/static/styles.css?v=20261203-task-axis-head-align">
     <link rel="stylesheet" href="./assets/v1/static/cite-button.css">
     <link rel="stylesheet" href="./assets/version-selector.css?v=20260825-v4">
 </head>
@@ -24,6 +24,7 @@
             <a href="?page=news.md" class="header-link">[News]</a>
             <a href="?page=qa.md" class="header-link">[Q&amp;A]</a>
             <a href="?page=timeline.md" class="header-link">[Timeline]</a>
+            <a href="?page=task_list.md" class="header-link">[Task List]</a>
             <a href="https://world-snapshot.github.io/doc/index.html" class="header-link" data-render-markdown="false">[Document]</a>
             <a href="https://github.com/World-Snapshot" class="header-link">[GitHub Org]</a>
             <a href="https://x.com/SenFang01" class="header-link">[Author X]</a>
@@ -401,10 +402,11 @@
         }
 
         async function fetchMarkdownPage(page) {
-            if (markdownCache.has(page)) return markdownCache.get(page);
+            const remotePage = isRemoteMarkdownPage(page);
+            if (remotePage && markdownCache.has(page)) return markdownCache.get(page);
             const request = (async () => {
-                if (!isRemoteMarkdownPage(page)) {
-                    const response = await fetch(page);
+                if (!remotePage) {
+                    const response = await fetch(page, { cache: 'no-store' });
                     if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
                     return response.text();
                 }
@@ -426,11 +428,11 @@
                 }
                 throw lastError || new Error('Failed to load remote Markdown');
             })();
-            markdownCache.set(page, request);
+            if (remotePage) markdownCache.set(page, request);
             try {
                 return await request;
             } catch (error) {
-                markdownCache.delete(page);
+                if (remotePage) markdownCache.delete(page);
                 throw error;
             }
         }
