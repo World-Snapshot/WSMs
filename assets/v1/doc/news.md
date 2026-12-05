@@ -1,5 +1,6 @@
 ## News
 
+- **2026 Dec 1:** Our work was reported by China's top-tier media <img class="news-media-logo" src="../static/images/media/xinzhiyuan.jpg" alt="新智元" title="新智元"><img class="news-media-logo" src="../static/images/media/52cv.jpg" alt="我爱计算机视觉" title="我爱计算机视觉">, whose readers are almost all researchers.
 - **2026 Nov 21:** We have consolidated WSM v1 into a single 43 GB model file with roughly 18 billion parameters. Training checkpoints, optimizer states, and logs are now hosted separately as [Post-training Materials](https://huggingface.co/World-Snapshot/WSM_v1-Training-Resources), and `wsms`, `WSMPipeline`, and ControlWorld have been updated. Please [report any migration issues](https://github.com/World-Snapshot/WSMs/issues).
 - **2026 Nov 18:** 🎉🎉 We have fully open-sourced everything of WSMs, including paper, code, data, documentation, WebUI, Live Demo, Training state file, one-click installation via Pip/Pipeline, evaluation scripts, and even training logs. Enjoy it!
 - **2025 Feb 7:** Guideline ["Model Design Guideline Memo"](https://world-snapshot.github.io/doc/index.html?page=S6_materials/01_guideline.md) completed.

@@ -741,6 +741,26 @@ body {
     margin-right: 8px;
 }
 
+.button-logo {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.markdown-section img.news-media-logo,
+.html-section img.news-media-logo {
+    display: inline-block;
+    width: 1.1em;
+    height: 1.1em;
+    max-width: none;
+    margin: 0 0.18em;
+    border-radius: 3px;
+    object-fit: cover;
+    vertical-align: -0.18em;
+}
+
 /* A whole element can act as the trigger for a contextual footnote. */
 .region-footnote {
     position: relative;
@@ -777,6 +797,16 @@ body {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+}
+
+.media-footnote-text {
+    width: 280px;
+    max-width: min(280px, calc(100vw - 32px));
+    padding: 7px 9px;
+    border-color: #17663a;
+    background: #f3fbf6;
+    color: #124f2e;
+    font-weight: 500;
 }
 
 .video-container {

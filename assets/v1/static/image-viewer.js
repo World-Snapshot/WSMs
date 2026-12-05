@@ -5,7 +5,7 @@
     const container = document.querySelector('.container');
     if (!container) return;
 
-    const imageSelector = 'img[alt]:not([alt=""])';
+    const imageSelector = 'img[alt]:not([alt=""]):not(.news-media-logo)';
     const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     const lens = document.createElement('div');
     const lightbox = document.createElement('div');
