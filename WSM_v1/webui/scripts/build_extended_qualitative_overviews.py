@@ -7,7 +7,7 @@ import json
 import math
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -20,7 +20,6 @@ ROWS_PER_SHEET = 4
 CARD_WIDTH = 1350
 CARD_HEIGHT = 386
 ROW_GAP = 8
-SHEET_HEIGHT = CARD_HEIGHT * ROWS_PER_SHEET + ROW_GAP * (ROWS_PER_SHEET - 1)
 
 PARTS = (
     ("A · Estimation and reconstruction", "Extended Part I", "Estimation and Reconstruction"),
@@ -28,15 +27,6 @@ PARTS = (
     ("C · Conditional control", "Extended Part III", "Conditional Control"),
     ("D · Inverse rendering", "Extended Part IV", "Inverse Rendering"),
 )
-
-
-def font(size: int, *, bold: bool = False):
-    suffix = "-Bold" if bold else ""
-    path = Path(f"/usr/share/fonts/truetype/dejavu/DejaVuSans{suffix}.ttf")
-    try:
-        return ImageFont.truetype(str(path), size=size)
-    except OSError:
-        return ImageFont.load_default()
 
 
 def balanced_chunks(items: list[dict], maximum_size: int):
@@ -48,30 +38,6 @@ def balanced_chunks(items: list[dict], maximum_size: int):
         size = base_size + (1 if sheet_index < larger_sheet_count else 0)
         yield items[start : start + size]
         start += size
-
-
-def render_cover(part_label: str, category: str, task_count: int, sheet_count: int, path: Path) -> None:
-    canvas = Image.new("RGB", (CARD_WIDTH, SHEET_HEIGHT), "#f4f7fb")
-    draw = ImageDraw.Draw(canvas)
-    draw.rectangle((0, 0, 28, SHEET_HEIGHT), fill="#705785")
-    draw.rectangle((28, 0, CARD_WIDTH, 22), fill="#2d6f9f")
-    draw.text((96, 250), part_label, fill="#705785", font=font(54, bold=True))
-    draw.text((96, 342), category, fill="#20384b", font=font(72, bold=True))
-    draw.line((96, 455, CARD_WIDTH - 96, 455), fill="#9fb7cc", width=3)
-    draw.text((96, 525), f"{task_count:,} qualitative tasks", fill="#2d6f9f", font=font(42, bold=True))
-    draw.text(
-        (96, 600),
-        f"{sheet_count:,} overview sheets · up to {ROWS_PER_SHEET} rows each",
-        fill="#4f5964",
-        font=font(34),
-    )
-    draw.text(
-        (96, SHEET_HEIGHT - 150),
-        "Extended qualitative task bank",
-        fill="#705785",
-        font=font(30, bold=True),
-    )
-    canvas.save(path, format="WEBP", quality=90, method=6)
 
 
 def render_sheet(tasks: list[dict], path: Path) -> None:
@@ -109,18 +75,6 @@ def main() -> None:
         )
         sheet_count = math.ceil(len(tasks) / ROWS_PER_SHEET)
         slug = part_label.lower().replace(" ", "_")
-        cover_name = f"{slug}_cover.webp"
-        render_cover(part_label, category, len(tasks), sheet_count, OUTPUT_ROOT / cover_name)
-        manifest_items.append(
-            {
-                "asset": cover_name,
-                "title": f"{part_label} · {category} · Overview",
-                "part": part_label,
-                "category": category,
-                "kind": "cover",
-            }
-        )
-
         for sheet_index, sheet_tasks in enumerate(
             balanced_chunks(tasks, ROWS_PER_SHEET), start=1
         ):
@@ -143,14 +97,14 @@ def main() -> None:
                 "category": category,
                 "tasks": len(tasks),
                 "task_sheets": sheet_count,
-                "figures_with_cover": sheet_count + 1,
+                "figures": sheet_count,
             }
         )
 
     if sum(item["tasks"] for item in part_summaries) != 748:
         raise RuntimeError("Extended Part task counts do not cover the curated bank")
-    if len(manifest_items) != 192:
-        raise RuntimeError(f"Expected 192 extended figures, found {len(manifest_items)}")
+    if len(manifest_items) != 188:
+        raise RuntimeError(f"Expected 188 extended figures, found {len(manifest_items)}")
 
     OUTPUT_MANIFEST.write_text(
         json.dumps(
@@ -161,8 +115,7 @@ def main() -> None:
                 "counts": {
                     "tasks": 748,
                     "task_sheets": 188,
-                    "part_covers": 4,
-                    "figures": 192,
+                    "figures": 188,
                 },
                 "items": manifest_items,
             },
