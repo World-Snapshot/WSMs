@@ -106,8 +106,10 @@ def main() -> None:
     if unknown_examples:
         raise RuntimeError(f"Unknown qualitative task examples: {unknown_examples[:5]}")
     for task_id, example in examples.items():
-        if set(example) != {"asset", "alt"}:
+        if set(example) != {"asset", "alt", "source"}:
             raise RuntimeError(f"Invalid qualitative example fields for {task_id}")
+        if example["source"] not in {"paper", "curated"}:
+            raise RuntimeError(f"Invalid qualitative example source for {task_id}")
         asset = REPO_ROOT / str(example["asset"])
         if not asset.is_file():
             raise FileNotFoundError(f"Missing qualitative example for {task_id}: {asset}")

@@ -1,0 +1,2510 @@
+{
+  "schema_version": 1,
+  "rows_per_task_sheet": 4,
+  "parts": [
+    {
+      "part": "Extended Part I",
+      "category": "Estimation and Reconstruction",
+      "tasks": 4,
+      "task_sheets": 1,
+      "figures_with_cover": 2
+    },
+    {
+      "part": "Extended Part II",
+      "category": "Narrow Visual Generation",
+      "tasks": 3,
+      "task_sheets": 1,
+      "figures_with_cover": 2
+    },
+    {
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "tasks": 352,
+      "task_sheets": 88,
+      "figures_with_cover": 89
+    },
+    {
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "tasks": 389,
+      "task_sheets": 98,
+      "figures_with_cover": 99
+    }
+  ],
+  "counts": {
+    "tasks": 748,
+    "task_sheets": 188,
+    "part_covers": 4,
+    "figures": 192
+  },
+  "items": [
+    {
+      "asset": "extended_part_i_cover.webp",
+      "title": "Extended Part I · Estimation and Reconstruction · Overview",
+      "part": "Extended Part I",
+      "category": "Estimation and Reconstruction",
+      "kind": "cover"
+    },
+    {
+      "asset": "extended_part_i_sheet_001.webp",
+      "title": "Extended Part I · Estimation and Reconstruction (1/1)",
+      "part": "Extended Part I",
+      "category": "Estimation and Reconstruction",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000018",
+        "dense:Channel_Head_000019",
+        "dense:Channel_Head_000023",
+        "dense:Channel_Head_000024"
+      ]
+    },
+    {
+      "asset": "extended_part_ii_cover.webp",
+      "title": "Extended Part II · Narrow Visual Generation · Overview",
+      "part": "Extended Part II",
+      "category": "Narrow Visual Generation",
+      "kind": "cover"
+    },
+    {
+      "asset": "extended_part_ii_sheet_001.webp",
+      "title": "Extended Part II · Narrow Visual Generation (1/1)",
+      "part": "Extended Part II",
+      "category": "Narrow Visual Generation",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001502",
+        "dense:Channel_Head_001887",
+        "dense:Channel_Head_002272"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_cover.webp",
+      "title": "Extended Part III · Conditional Control · Overview",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "cover"
+    },
+    {
+      "asset": "extended_part_iii_sheet_001.webp",
+      "title": "Extended Part III · Conditional Control (1/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000118",
+        "dense:Channel_Head_000120",
+        "dense:Channel_Head_000121",
+        "dense:Channel_Head_000122"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_002.webp",
+      "title": "Extended Part III · Conditional Control (2/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000123",
+        "dense:Channel_Head_000124",
+        "dense:Channel_Head_000125",
+        "dense:Channel_Head_000154"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_003.webp",
+      "title": "Extended Part III · Conditional Control (3/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000195",
+        "dense:Channel_Head_000196",
+        "dense:Channel_Head_000198",
+        "dense:Channel_Head_000199"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_004.webp",
+      "title": "Extended Part III · Conditional Control (4/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000201",
+        "dense:Channel_Head_000272",
+        "dense:Channel_Head_000273",
+        "dense:Channel_Head_000274"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_005.webp",
+      "title": "Extended Part III · Conditional Control (5/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000276",
+        "dense:Channel_Head_000277",
+        "dense:Channel_Head_000278",
+        "dense:Channel_Head_000280"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_006.webp",
+      "title": "Extended Part III · Conditional Control (6/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000281",
+        "dense:Channel_Head_000283",
+        "dense:Channel_Head_000284",
+        "dense:Channel_Head_000301"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_007.webp",
+      "title": "Extended Part III · Conditional Control (7/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000302",
+        "dense:Channel_Head_000303",
+        "dense:Channel_Head_000304",
+        "dense:Channel_Head_000305"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_008.webp",
+      "title": "Extended Part III · Conditional Control (8/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000306",
+        "dense:Channel_Head_000307",
+        "dense:Channel_Head_000308",
+        "dense:Channel_Head_000349"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_009.webp",
+      "title": "Extended Part III · Conditional Control (9/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000350",
+        "dense:Channel_Head_000351",
+        "dense:Channel_Head_000352",
+        "dense:Channel_Head_000354"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_010.webp",
+      "title": "Extended Part III · Conditional Control (10/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000357",
+        "dense:Channel_Head_000385",
+        "dense:Channel_Head_000427",
+        "dense:Channel_Head_000428"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_011.webp",
+      "title": "Extended Part III · Conditional Control (11/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000429",
+        "dense:Channel_Head_000430",
+        "dense:Channel_Head_000432",
+        "dense:Channel_Head_000462"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_012.webp",
+      "title": "Extended Part III · Conditional Control (12/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000503",
+        "dense:Channel_Head_000504",
+        "dense:Channel_Head_000506",
+        "dense:Channel_Head_000507"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_013.webp",
+      "title": "Extended Part III · Conditional Control (13/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000509",
+        "dense:Channel_Head_000511",
+        "dense:Channel_Head_000580",
+        "dense:Channel_Head_000581"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_014.webp",
+      "title": "Extended Part III · Conditional Control (14/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000583",
+        "dense:Channel_Head_000584",
+        "dense:Channel_Head_000585",
+        "dense:Channel_Head_000588"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_015.webp",
+      "title": "Extended Part III · Conditional Control (15/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000616",
+        "dense:Channel_Head_000657",
+        "dense:Channel_Head_000658",
+        "dense:Channel_Head_000659"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_016.webp",
+      "title": "Extended Part III · Conditional Control (16/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000660",
+        "dense:Channel_Head_000735",
+        "dense:Channel_Head_000736",
+        "dense:Channel_Head_000738"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_017.webp",
+      "title": "Extended Part III · Conditional Control (17/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000739",
+        "dense:Channel_Head_000811",
+        "dense:Channel_Head_000812",
+        "dense:Channel_Head_000813"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_018.webp",
+      "title": "Extended Part III · Conditional Control (18/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000814",
+        "dense:Channel_Head_000815",
+        "dense:Channel_Head_000817",
+        "dense:Channel_Head_000818"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_019.webp",
+      "title": "Extended Part III · Conditional Control (19/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000847",
+        "dense:Channel_Head_000899",
+        "dense:Channel_Head_000900",
+        "dense:Channel_Head_000901"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_020.webp",
+      "title": "Extended Part III · Conditional Control (20/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000902",
+        "dense:Channel_Head_000903",
+        "dense:Channel_Head_000904",
+        "dense:Channel_Head_000905"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_021.webp",
+      "title": "Extended Part III · Conditional Control (21/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000906",
+        "dense:Channel_Head_000907",
+        "dense:Channel_Head_000909",
+        "dense:Channel_Head_000910"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_022.webp",
+      "title": "Extended Part III · Conditional Control (22/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000911",
+        "dense:Channel_Head_000912",
+        "dense:Channel_Head_000913",
+        "dense:Channel_Head_000915"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_023.webp",
+      "title": "Extended Part III · Conditional Control (23/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001052",
+        "dense:Channel_Head_001054",
+        "dense:Channel_Head_001056",
+        "dense:Channel_Head_001057"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_024.webp",
+      "title": "Extended Part III · Conditional Control (24/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001058",
+        "dense:Channel_Head_001059",
+        "dense:Channel_Head_001060",
+        "dense:Channel_Head_001061"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_025.webp",
+      "title": "Extended Part III · Conditional Control (25/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001062",
+        "dense:Channel_Head_001063",
+        "dense:Channel_Head_001064",
+        "dense:Channel_Head_001065"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_026.webp",
+      "title": "Extended Part III · Conditional Control (26/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001067",
+        "dense:Channel_Head_001069",
+        "dense:Channel_Head_001129",
+        "dense:Channel_Head_001131"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_027.webp",
+      "title": "Extended Part III · Conditional Control (27/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001132",
+        "dense:Channel_Head_001134",
+        "dense:Channel_Head_001135",
+        "dense:Channel_Head_001136"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_028.webp",
+      "title": "Extended Part III · Conditional Control (28/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001137",
+        "dense:Channel_Head_001138",
+        "dense:Channel_Head_001139",
+        "dense:Channel_Head_001140"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_029.webp",
+      "title": "Extended Part III · Conditional Control (29/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001141",
+        "dense:Channel_Head_001142",
+        "dense:Channel_Head_001143",
+        "dense:Channel_Head_001144"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_030.webp",
+      "title": "Extended Part III · Conditional Control (30/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001146",
+        "dense:Channel_Head_001206",
+        "dense:Channel_Head_001209",
+        "dense:Channel_Head_001210"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_031.webp",
+      "title": "Extended Part III · Conditional Control (31/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001211",
+        "dense:Channel_Head_001212",
+        "dense:Channel_Head_001213",
+        "dense:Channel_Head_001214"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_032.webp",
+      "title": "Extended Part III · Conditional Control (32/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001215",
+        "dense:Channel_Head_001216",
+        "dense:Channel_Head_001217",
+        "dense:Channel_Head_001218"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_033.webp",
+      "title": "Extended Part III · Conditional Control (33/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001219",
+        "dense:Channel_Head_001220",
+        "dense:Channel_Head_001221",
+        "dense:Channel_Head_001223"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_034.webp",
+      "title": "Extended Part III · Conditional Control (34/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001283",
+        "dense:Channel_Head_001285",
+        "dense:Channel_Head_001286",
+        "dense:Channel_Head_001288"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_035.webp",
+      "title": "Extended Part III · Conditional Control (35/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001289",
+        "dense:Channel_Head_001291",
+        "dense:Channel_Head_001292",
+        "dense:Channel_Head_001293"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_036.webp",
+      "title": "Extended Part III · Conditional Control (36/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001294",
+        "dense:Channel_Head_001295",
+        "dense:Channel_Head_001296",
+        "dense:Channel_Head_001297"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_037.webp",
+      "title": "Extended Part III · Conditional Control (37/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001298",
+        "dense:Channel_Head_001300",
+        "dense:Channel_Head_001360",
+        "dense:Channel_Head_001362"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_038.webp",
+      "title": "Extended Part III · Conditional Control (38/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001363",
+        "dense:Channel_Head_001364",
+        "dense:Channel_Head_001365",
+        "dense:Channel_Head_001366"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_039.webp",
+      "title": "Extended Part III · Conditional Control (39/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001367",
+        "dense:Channel_Head_001368",
+        "dense:Channel_Head_001369",
+        "dense:Channel_Head_001370"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_040.webp",
+      "title": "Extended Part III · Conditional Control (40/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001371",
+        "dense:Channel_Head_001373",
+        "dense:Channel_Head_001375",
+        "dense:Channel_Head_001377"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_041.webp",
+      "title": "Extended Part III · Conditional Control (41/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001439",
+        "dense:Channel_Head_001440",
+        "dense:Channel_Head_001441",
+        "dense:Channel_Head_001442"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_042.webp",
+      "title": "Extended Part III · Conditional Control (42/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001443",
+        "dense:Channel_Head_001444",
+        "dense:Channel_Head_001445",
+        "dense:Channel_Head_001446"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_043.webp",
+      "title": "Extended Part III · Conditional Control (43/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001447",
+        "dense:Channel_Head_001448",
+        "dense:Channel_Head_001450",
+        "dense:Channel_Head_001451"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_044.webp",
+      "title": "Extended Part III · Conditional Control (44/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001452",
+        "dense:Channel_Head_001454",
+        "dense:Channel_Head_001514",
+        "dense:Channel_Head_001516"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_045.webp",
+      "title": "Extended Part III · Conditional Control (45/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001517",
+        "dense:Channel_Head_001518",
+        "dense:Channel_Head_001519",
+        "dense:Channel_Head_001520"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_046.webp",
+      "title": "Extended Part III · Conditional Control (46/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001521",
+        "dense:Channel_Head_001522",
+        "dense:Channel_Head_001523",
+        "dense:Channel_Head_001524"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_047.webp",
+      "title": "Extended Part III · Conditional Control (47/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001525",
+        "dense:Channel_Head_001527",
+        "dense:Channel_Head_001528",
+        "dense:Channel_Head_001529"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_048.webp",
+      "title": "Extended Part III · Conditional Control (48/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001531",
+        "dense:Channel_Head_001591",
+        "dense:Channel_Head_001593",
+        "dense:Channel_Head_001594"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_049.webp",
+      "title": "Extended Part III · Conditional Control (49/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001595",
+        "dense:Channel_Head_001596",
+        "dense:Channel_Head_001597",
+        "dense:Channel_Head_001598"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_050.webp",
+      "title": "Extended Part III · Conditional Control (50/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001599",
+        "dense:Channel_Head_001601",
+        "dense:Channel_Head_001602",
+        "dense:Channel_Head_001605"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_051.webp",
+      "title": "Extended Part III · Conditional Control (51/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001606",
+        "dense:Channel_Head_001608",
+        "dense:Channel_Head_001668",
+        "dense:Channel_Head_001670"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_052.webp",
+      "title": "Extended Part III · Conditional Control (52/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001671",
+        "dense:Channel_Head_001672",
+        "dense:Channel_Head_001673",
+        "dense:Channel_Head_001674"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_053.webp",
+      "title": "Extended Part III · Conditional Control (53/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001675",
+        "dense:Channel_Head_001676",
+        "dense:Channel_Head_001677",
+        "dense:Channel_Head_001678"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_054.webp",
+      "title": "Extended Part III · Conditional Control (54/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001679",
+        "dense:Channel_Head_001680",
+        "dense:Channel_Head_001681",
+        "dense:Channel_Head_001682"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_055.webp",
+      "title": "Extended Part III · Conditional Control (55/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001683",
+        "dense:Channel_Head_001685",
+        "dense:Channel_Head_001745",
+        "dense:Channel_Head_001747"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_056.webp",
+      "title": "Extended Part III · Conditional Control (56/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001748",
+        "dense:Channel_Head_001749",
+        "dense:Channel_Head_001750",
+        "dense:Channel_Head_001751"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_057.webp",
+      "title": "Extended Part III · Conditional Control (57/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001752",
+        "dense:Channel_Head_001753",
+        "dense:Channel_Head_001754",
+        "dense:Channel_Head_001755"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_058.webp",
+      "title": "Extended Part III · Conditional Control (58/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001756",
+        "dense:Channel_Head_001757",
+        "dense:Channel_Head_001758",
+        "dense:Channel_Head_001759"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_059.webp",
+      "title": "Extended Part III · Conditional Control (59/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001760",
+        "dense:Channel_Head_001762",
+        "dense:Channel_Head_001822",
+        "dense:Channel_Head_001824"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_060.webp",
+      "title": "Extended Part III · Conditional Control (60/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001825",
+        "dense:Channel_Head_001826",
+        "dense:Channel_Head_001827",
+        "dense:Channel_Head_001828"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_061.webp",
+      "title": "Extended Part III · Conditional Control (61/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001829",
+        "dense:Channel_Head_001830",
+        "dense:Channel_Head_001831",
+        "dense:Channel_Head_001832"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_062.webp",
+      "title": "Extended Part III · Conditional Control (62/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001833",
+        "dense:Channel_Head_001835",
+        "dense:Channel_Head_001836",
+        "dense:Channel_Head_001837"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_063.webp",
+      "title": "Extended Part III · Conditional Control (63/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001839",
+        "dense:Channel_Head_001899",
+        "dense:Channel_Head_001901",
+        "dense:Channel_Head_001902"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_064.webp",
+      "title": "Extended Part III · Conditional Control (64/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001904",
+        "dense:Channel_Head_001906",
+        "dense:Channel_Head_001907",
+        "dense:Channel_Head_001908"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_065.webp",
+      "title": "Extended Part III · Conditional Control (65/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001909",
+        "dense:Channel_Head_001910",
+        "dense:Channel_Head_001911",
+        "dense:Channel_Head_001912"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_066.webp",
+      "title": "Extended Part III · Conditional Control (66/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001913",
+        "dense:Channel_Head_001914",
+        "dense:Channel_Head_001916",
+        "dense:Channel_Head_001976"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_067.webp",
+      "title": "Extended Part III · Conditional Control (67/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001978",
+        "dense:Channel_Head_001979",
+        "dense:Channel_Head_001980",
+        "dense:Channel_Head_001981"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_068.webp",
+      "title": "Extended Part III · Conditional Control (68/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001982",
+        "dense:Channel_Head_001983",
+        "dense:Channel_Head_001984",
+        "dense:Channel_Head_001985"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_069.webp",
+      "title": "Extended Part III · Conditional Control (69/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001986",
+        "dense:Channel_Head_001987",
+        "dense:Channel_Head_001988",
+        "dense:Channel_Head_001990"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_070.webp",
+      "title": "Extended Part III · Conditional Control (70/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001991",
+        "dense:Channel_Head_001993",
+        "dense:Channel_Head_002053",
+        "dense:Channel_Head_002055"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_071.webp",
+      "title": "Extended Part III · Conditional Control (71/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002056",
+        "dense:Channel_Head_002057",
+        "dense:Channel_Head_002058",
+        "dense:Channel_Head_002059"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_072.webp",
+      "title": "Extended Part III · Conditional Control (72/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002060",
+        "dense:Channel_Head_002061",
+        "dense:Channel_Head_002063",
+        "dense:Channel_Head_002064"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_073.webp",
+      "title": "Extended Part III · Conditional Control (73/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002065",
+        "dense:Channel_Head_002067",
+        "dense:Channel_Head_002068",
+        "dense:Channel_Head_002070"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_074.webp",
+      "title": "Extended Part III · Conditional Control (74/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002130",
+        "dense:Channel_Head_002133",
+        "dense:Channel_Head_002134",
+        "dense:Channel_Head_002135"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_075.webp",
+      "title": "Extended Part III · Conditional Control (75/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002136",
+        "dense:Channel_Head_002137",
+        "dense:Channel_Head_002138",
+        "dense:Channel_Head_002139"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_076.webp",
+      "title": "Extended Part III · Conditional Control (76/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002140",
+        "dense:Channel_Head_002141",
+        "dense:Channel_Head_002142",
+        "dense:Channel_Head_002144"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_077.webp",
+      "title": "Extended Part III · Conditional Control (77/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002145",
+        "dense:Channel_Head_002147",
+        "dense:Channel_Head_002286",
+        "dense:Channel_Head_002287"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_078.webp",
+      "title": "Extended Part III · Conditional Control (78/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002288",
+        "dense:Channel_Head_002289",
+        "dense:Channel_Head_002290",
+        "dense:Channel_Head_002459"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_079.webp",
+      "title": "Extended Part III · Conditional Control (79/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002460",
+        "dense:Channel_Head_002461",
+        "dense:Channel_Head_002462",
+        "dense:Channel_Head_002463"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_080.webp",
+      "title": "Extended Part III · Conditional Control (80/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002536",
+        "dense:Channel_Head_002537",
+        "dense:Channel_Head_002538",
+        "dense:Channel_Head_002539"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_081.webp",
+      "title": "Extended Part III · Conditional Control (81/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002540",
+        "dense:Channel_Head_002612",
+        "dense:Channel_Head_002615",
+        "dense:Channel_Head_002616"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_082.webp",
+      "title": "Extended Part III · Conditional Control (82/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002617",
+        "dense:Channel_Head_002689",
+        "dense:Channel_Head_002690",
+        "dense:Channel_Head_002691"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_083.webp",
+      "title": "Extended Part III · Conditional Control (83/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002693",
+        "dense:Channel_Head_002694",
+        "dense:Channel_Head_002766",
+        "dense:Channel_Head_002767"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_084.webp",
+      "title": "Extended Part III · Conditional Control (84/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002768",
+        "dense:Channel_Head_002769",
+        "dense:Channel_Head_002771",
+        "dense:Channel_Head_002843"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_085.webp",
+      "title": "Extended Part III · Conditional Control (85/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002844",
+        "dense:Channel_Head_002845",
+        "dense:Channel_Head_002846",
+        "dense:Channel_Head_002847"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_086.webp",
+      "title": "Extended Part III · Conditional Control (86/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002848",
+        "dense:Channel_Head_002920",
+        "dense:Channel_Head_002921",
+        "dense:Channel_Head_002922"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_087.webp",
+      "title": "Extended Part III · Conditional Control (87/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002923",
+        "dense:Channel_Head_002924",
+        "dense:Channel_Head_002925",
+        "dense:Channel_Head_002967"
+      ]
+    },
+    {
+      "asset": "extended_part_iii_sheet_088.webp",
+      "title": "Extended Part III · Conditional Control (88/88)",
+      "part": "Extended Part III",
+      "category": "Conditional Control",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002968",
+        "dense:Channel_Head_002970",
+        "dense:Channel_Head_002973",
+        "dense:Channel_Head_002974"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_cover.webp",
+      "title": "Extended Part IV · Inverse Rendering · Overview",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "cover"
+    },
+    {
+      "asset": "extended_part_iv_sheet_001.webp",
+      "title": "Extended Part IV · Inverse Rendering (1/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000156",
+        "dense:Channel_Head_000158",
+        "dense:Channel_Head_000159",
+        "dense:Channel_Head_000160"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_002.webp",
+      "title": "Extended Part IV · Inverse Rendering (2/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000161",
+        "dense:Channel_Head_000162",
+        "dense:Channel_Head_000164",
+        "dense:Channel_Head_000192"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_003.webp",
+      "title": "Extended Part IV · Inverse Rendering (3/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000233",
+        "dense:Channel_Head_000234",
+        "dense:Channel_Head_000236",
+        "dense:Channel_Head_000237"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_004.webp",
+      "title": "Extended Part IV · Inverse Rendering (4/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000238",
+        "dense:Channel_Head_000239",
+        "dense:Channel_Head_000240",
+        "dense:Channel_Head_000241"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_005.webp",
+      "title": "Extended Part IV · Inverse Rendering (5/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000269",
+        "dense:Channel_Head_000310",
+        "dense:Channel_Head_000311",
+        "dense:Channel_Head_000312"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_006.webp",
+      "title": "Extended Part IV · Inverse Rendering (6/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000314",
+        "dense:Channel_Head_000315",
+        "dense:Channel_Head_000316",
+        "dense:Channel_Head_000318"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_007.webp",
+      "title": "Extended Part IV · Inverse Rendering (7/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000321",
+        "dense:Channel_Head_000333",
+        "dense:Channel_Head_000334",
+        "dense:Channel_Head_000335"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_008.webp",
+      "title": "Extended Part IV · Inverse Rendering (8/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000337",
+        "dense:Channel_Head_000339",
+        "dense:Channel_Head_000340",
+        "dense:Channel_Head_000341"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_009.webp",
+      "title": "Extended Part IV · Inverse Rendering (9/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000342",
+        "dense:Channel_Head_000343",
+        "dense:Channel_Head_000344",
+        "dense:Channel_Head_000345"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_010.webp",
+      "title": "Extended Part IV · Inverse Rendering (10/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000346",
+        "dense:Channel_Head_000387",
+        "dense:Channel_Head_000388",
+        "dense:Channel_Head_000389"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_011.webp",
+      "title": "Extended Part IV · Inverse Rendering (11/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000390",
+        "dense:Channel_Head_000392",
+        "dense:Channel_Head_000395",
+        "dense:Channel_Head_000423"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_012.webp",
+      "title": "Extended Part IV · Inverse Rendering (12/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000465",
+        "dense:Channel_Head_000466",
+        "dense:Channel_Head_000467",
+        "dense:Channel_Head_000468"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_013.webp",
+      "title": "Extended Part IV · Inverse Rendering (13/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000470",
+        "dense:Channel_Head_000500",
+        "dense:Channel_Head_000541",
+        "dense:Channel_Head_000542"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_014.webp",
+      "title": "Extended Part IV · Inverse Rendering (14/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000544",
+        "dense:Channel_Head_000545",
+        "dense:Channel_Head_000547",
+        "dense:Channel_Head_000549"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_015.webp",
+      "title": "Extended Part IV · Inverse Rendering (15/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000577",
+        "dense:Channel_Head_000618",
+        "dense:Channel_Head_000619",
+        "dense:Channel_Head_000621"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_016.webp",
+      "title": "Extended Part IV · Inverse Rendering (16/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000622",
+        "dense:Channel_Head_000623",
+        "dense:Channel_Head_000654",
+        "dense:Channel_Head_000695"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_017.webp",
+      "title": "Extended Part IV · Inverse Rendering (17/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000696",
+        "dense:Channel_Head_000697",
+        "dense:Channel_Head_000698",
+        "dense:Channel_Head_000699"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_018.webp",
+      "title": "Extended Part IV · Inverse Rendering (18/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000703",
+        "dense:Channel_Head_000731",
+        "dense:Channel_Head_000772",
+        "dense:Channel_Head_000773"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_019.webp",
+      "title": "Extended Part IV · Inverse Rendering (19/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000774",
+        "dense:Channel_Head_000776",
+        "dense:Channel_Head_000777",
+        "dense:Channel_Head_000780"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_020.webp",
+      "title": "Extended Part IV · Inverse Rendering (20/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000808",
+        "dense:Channel_Head_000849",
+        "dense:Channel_Head_000850",
+        "dense:Channel_Head_000851"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_021.webp",
+      "title": "Extended Part IV · Inverse Rendering (21/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000852",
+        "dense:Channel_Head_000853",
+        "dense:Channel_Head_000854",
+        "dense:Channel_Head_000855"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_022.webp",
+      "title": "Extended Part IV · Inverse Rendering (22/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000856",
+        "dense:Channel_Head_000857",
+        "dense:Channel_Head_000885",
+        "dense:Channel_Head_000937"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_023.webp",
+      "title": "Extended Part IV · Inverse Rendering (23/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000938",
+        "dense:Channel_Head_000939",
+        "dense:Channel_Head_000940",
+        "dense:Channel_Head_000941"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_024.webp",
+      "title": "Extended Part IV · Inverse Rendering (24/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000942",
+        "dense:Channel_Head_000943",
+        "dense:Channel_Head_000944",
+        "dense:Channel_Head_000945"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_025.webp",
+      "title": "Extended Part IV · Inverse Rendering (25/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000947",
+        "dense:Channel_Head_000948",
+        "dense:Channel_Head_000949",
+        "dense:Channel_Head_000950"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_026.webp",
+      "title": "Extended Part IV · Inverse Rendering (26/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_000951",
+        "dense:Channel_Head_000953",
+        "dense:Channel_Head_001090",
+        "dense:Channel_Head_001092"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_027.webp",
+      "title": "Extended Part IV · Inverse Rendering (27/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001094",
+        "dense:Channel_Head_001095",
+        "dense:Channel_Head_001096",
+        "dense:Channel_Head_001097"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_028.webp",
+      "title": "Extended Part IV · Inverse Rendering (28/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001098",
+        "dense:Channel_Head_001099",
+        "dense:Channel_Head_001100",
+        "dense:Channel_Head_001101"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_029.webp",
+      "title": "Extended Part IV · Inverse Rendering (29/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001102",
+        "dense:Channel_Head_001103",
+        "dense:Channel_Head_001105",
+        "dense:Channel_Head_001107"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_030.webp",
+      "title": "Extended Part IV · Inverse Rendering (30/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001167",
+        "dense:Channel_Head_001169",
+        "dense:Channel_Head_001170",
+        "dense:Channel_Head_001172"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_031.webp",
+      "title": "Extended Part IV · Inverse Rendering (31/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001173",
+        "dense:Channel_Head_001174",
+        "dense:Channel_Head_001175",
+        "dense:Channel_Head_001176"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_032.webp",
+      "title": "Extended Part IV · Inverse Rendering (32/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001177",
+        "dense:Channel_Head_001178",
+        "dense:Channel_Head_001179",
+        "dense:Channel_Head_001180"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_033.webp",
+      "title": "Extended Part IV · Inverse Rendering (33/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001181",
+        "dense:Channel_Head_001182",
+        "dense:Channel_Head_001184",
+        "dense:Channel_Head_001244"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_034.webp",
+      "title": "Extended Part IV · Inverse Rendering (34/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001247",
+        "dense:Channel_Head_001248",
+        "dense:Channel_Head_001249",
+        "dense:Channel_Head_001250"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_035.webp",
+      "title": "Extended Part IV · Inverse Rendering (35/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001251",
+        "dense:Channel_Head_001252",
+        "dense:Channel_Head_001253",
+        "dense:Channel_Head_001254"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_036.webp",
+      "title": "Extended Part IV · Inverse Rendering (36/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001255",
+        "dense:Channel_Head_001256",
+        "dense:Channel_Head_001257",
+        "dense:Channel_Head_001258"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_037.webp",
+      "title": "Extended Part IV · Inverse Rendering (37/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001259",
+        "dense:Channel_Head_001261",
+        "dense:Channel_Head_001321",
+        "dense:Channel_Head_001323"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_038.webp",
+      "title": "Extended Part IV · Inverse Rendering (38/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001324",
+        "dense:Channel_Head_001325",
+        "dense:Channel_Head_001326",
+        "dense:Channel_Head_001327"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_039.webp",
+      "title": "Extended Part IV · Inverse Rendering (39/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001328",
+        "dense:Channel_Head_001329",
+        "dense:Channel_Head_001330",
+        "dense:Channel_Head_001331"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_040.webp",
+      "title": "Extended Part IV · Inverse Rendering (40/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001332",
+        "dense:Channel_Head_001333",
+        "dense:Channel_Head_001334",
+        "dense:Channel_Head_001335"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_041.webp",
+      "title": "Extended Part IV · Inverse Rendering (41/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001336",
+        "dense:Channel_Head_001338",
+        "dense:Channel_Head_001398",
+        "dense:Channel_Head_001400"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_042.webp",
+      "title": "Extended Part IV · Inverse Rendering (42/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001401",
+        "dense:Channel_Head_001402",
+        "dense:Channel_Head_001403",
+        "dense:Channel_Head_001404"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_043.webp",
+      "title": "Extended Part IV · Inverse Rendering (43/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001405",
+        "dense:Channel_Head_001406",
+        "dense:Channel_Head_001407",
+        "dense:Channel_Head_001408"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_044.webp",
+      "title": "Extended Part IV · Inverse Rendering (44/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001409",
+        "dense:Channel_Head_001410",
+        "dense:Channel_Head_001412",
+        "dense:Channel_Head_001413"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_045.webp",
+      "title": "Extended Part IV · Inverse Rendering (45/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001415",
+        "dense:Channel_Head_001477",
+        "dense:Channel_Head_001478",
+        "dense:Channel_Head_001479"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_046.webp",
+      "title": "Extended Part IV · Inverse Rendering (46/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001480",
+        "dense:Channel_Head_001481",
+        "dense:Channel_Head_001482",
+        "dense:Channel_Head_001483"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_047.webp",
+      "title": "Extended Part IV · Inverse Rendering (47/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001484",
+        "dense:Channel_Head_001485",
+        "dense:Channel_Head_001486",
+        "dense:Channel_Head_001487"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_048.webp",
+      "title": "Extended Part IV · Inverse Rendering (48/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001488",
+        "dense:Channel_Head_001489",
+        "dense:Channel_Head_001490",
+        "dense:Channel_Head_001492"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_049.webp",
+      "title": "Extended Part IV · Inverse Rendering (49/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001552",
+        "dense:Channel_Head_001554",
+        "dense:Channel_Head_001555",
+        "dense:Channel_Head_001556"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_050.webp",
+      "title": "Extended Part IV · Inverse Rendering (50/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001557",
+        "dense:Channel_Head_001558",
+        "dense:Channel_Head_001559",
+        "dense:Channel_Head_001560"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_051.webp",
+      "title": "Extended Part IV · Inverse Rendering (51/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001561",
+        "dense:Channel_Head_001562",
+        "dense:Channel_Head_001563",
+        "dense:Channel_Head_001564"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_052.webp",
+      "title": "Extended Part IV · Inverse Rendering (52/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001565",
+        "dense:Channel_Head_001566",
+        "dense:Channel_Head_001567",
+        "dense:Channel_Head_001569"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_053.webp",
+      "title": "Extended Part IV · Inverse Rendering (53/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001629",
+        "dense:Channel_Head_001631",
+        "dense:Channel_Head_001632",
+        "dense:Channel_Head_001633"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_054.webp",
+      "title": "Extended Part IV · Inverse Rendering (54/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001634",
+        "dense:Channel_Head_001635",
+        "dense:Channel_Head_001636",
+        "dense:Channel_Head_001637"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_055.webp",
+      "title": "Extended Part IV · Inverse Rendering (55/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001639",
+        "dense:Channel_Head_001640",
+        "dense:Channel_Head_001643",
+        "dense:Channel_Head_001644"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_056.webp",
+      "title": "Extended Part IV · Inverse Rendering (56/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001646",
+        "dense:Channel_Head_001706",
+        "dense:Channel_Head_001708",
+        "dense:Channel_Head_001709"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_057.webp",
+      "title": "Extended Part IV · Inverse Rendering (57/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001710",
+        "dense:Channel_Head_001711",
+        "dense:Channel_Head_001712",
+        "dense:Channel_Head_001713"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_058.webp",
+      "title": "Extended Part IV · Inverse Rendering (58/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001714",
+        "dense:Channel_Head_001715",
+        "dense:Channel_Head_001716",
+        "dense:Channel_Head_001717"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_059.webp",
+      "title": "Extended Part IV · Inverse Rendering (59/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001718",
+        "dense:Channel_Head_001719",
+        "dense:Channel_Head_001720",
+        "dense:Channel_Head_001721"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_060.webp",
+      "title": "Extended Part IV · Inverse Rendering (60/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001723",
+        "dense:Channel_Head_001783",
+        "dense:Channel_Head_001785",
+        "dense:Channel_Head_001786"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_061.webp",
+      "title": "Extended Part IV · Inverse Rendering (61/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001787",
+        "dense:Channel_Head_001788",
+        "dense:Channel_Head_001789",
+        "dense:Channel_Head_001790"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_062.webp",
+      "title": "Extended Part IV · Inverse Rendering (62/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001791",
+        "dense:Channel_Head_001792",
+        "dense:Channel_Head_001793",
+        "dense:Channel_Head_001794"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_063.webp",
+      "title": "Extended Part IV · Inverse Rendering (63/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001795",
+        "dense:Channel_Head_001796",
+        "dense:Channel_Head_001797",
+        "dense:Channel_Head_001798"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_064.webp",
+      "title": "Extended Part IV · Inverse Rendering (64/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001800",
+        "dense:Channel_Head_001860",
+        "dense:Channel_Head_001862",
+        "dense:Channel_Head_001863"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_065.webp",
+      "title": "Extended Part IV · Inverse Rendering (65/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001864",
+        "dense:Channel_Head_001865",
+        "dense:Channel_Head_001866",
+        "dense:Channel_Head_001867"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_066.webp",
+      "title": "Extended Part IV · Inverse Rendering (66/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001868",
+        "dense:Channel_Head_001869",
+        "dense:Channel_Head_001870",
+        "dense:Channel_Head_001871"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_067.webp",
+      "title": "Extended Part IV · Inverse Rendering (67/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001872",
+        "dense:Channel_Head_001873",
+        "dense:Channel_Head_001874",
+        "dense:Channel_Head_001875"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_068.webp",
+      "title": "Extended Part IV · Inverse Rendering (68/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001877",
+        "dense:Channel_Head_001937",
+        "dense:Channel_Head_001939",
+        "dense:Channel_Head_001940"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_069.webp",
+      "title": "Extended Part IV · Inverse Rendering (69/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001941",
+        "dense:Channel_Head_001942",
+        "dense:Channel_Head_001943",
+        "dense:Channel_Head_001944"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_070.webp",
+      "title": "Extended Part IV · Inverse Rendering (70/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001945",
+        "dense:Channel_Head_001946",
+        "dense:Channel_Head_001947",
+        "dense:Channel_Head_001948"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_071.webp",
+      "title": "Extended Part IV · Inverse Rendering (71/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001949",
+        "dense:Channel_Head_001950",
+        "dense:Channel_Head_001951",
+        "dense:Channel_Head_001952"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_072.webp",
+      "title": "Extended Part IV · Inverse Rendering (72/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_001954",
+        "dense:Channel_Head_002014",
+        "dense:Channel_Head_002016",
+        "dense:Channel_Head_002017"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_073.webp",
+      "title": "Extended Part IV · Inverse Rendering (73/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002018",
+        "dense:Channel_Head_002019",
+        "dense:Channel_Head_002020",
+        "dense:Channel_Head_002021"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_074.webp",
+      "title": "Extended Part IV · Inverse Rendering (74/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002022",
+        "dense:Channel_Head_002023",
+        "dense:Channel_Head_002024",
+        "dense:Channel_Head_002025"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_075.webp",
+      "title": "Extended Part IV · Inverse Rendering (75/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002026",
+        "dense:Channel_Head_002027",
+        "dense:Channel_Head_002028",
+        "dense:Channel_Head_002029"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_076.webp",
+      "title": "Extended Part IV · Inverse Rendering (76/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002031",
+        "dense:Channel_Head_002091",
+        "dense:Channel_Head_002093",
+        "dense:Channel_Head_002094"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_077.webp",
+      "title": "Extended Part IV · Inverse Rendering (77/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002095",
+        "dense:Channel_Head_002096",
+        "dense:Channel_Head_002097",
+        "dense:Channel_Head_002098"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_078.webp",
+      "title": "Extended Part IV · Inverse Rendering (78/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002099",
+        "dense:Channel_Head_002101",
+        "dense:Channel_Head_002102",
+        "dense:Channel_Head_002103"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_079.webp",
+      "title": "Extended Part IV · Inverse Rendering (79/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002104",
+        "dense:Channel_Head_002105",
+        "dense:Channel_Head_002106",
+        "dense:Channel_Head_002108"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_080.webp",
+      "title": "Extended Part IV · Inverse Rendering (80/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002168",
+        "dense:Channel_Head_002171",
+        "dense:Channel_Head_002172",
+        "dense:Channel_Head_002173"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_081.webp",
+      "title": "Extended Part IV · Inverse Rendering (81/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002174",
+        "dense:Channel_Head_002175",
+        "dense:Channel_Head_002176",
+        "dense:Channel_Head_002177"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_082.webp",
+      "title": "Extended Part IV · Inverse Rendering (82/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002178",
+        "dense:Channel_Head_002179",
+        "dense:Channel_Head_002180",
+        "dense:Channel_Head_002181"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_083.webp",
+      "title": "Extended Part IV · Inverse Rendering (83/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002182",
+        "dense:Channel_Head_002183",
+        "dense:Channel_Head_002185",
+        "dense:Channel_Head_002324"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_084.webp",
+      "title": "Extended Part IV · Inverse Rendering (84/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002325",
+        "dense:Channel_Head_002326",
+        "dense:Channel_Head_002327",
+        "dense:Channel_Head_002328"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_085.webp",
+      "title": "Extended Part IV · Inverse Rendering (85/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002329",
+        "dense:Channel_Head_002330",
+        "dense:Channel_Head_002331",
+        "dense:Channel_Head_002332"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_086.webp",
+      "title": "Extended Part IV · Inverse Rendering (86/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002333",
+        "dense:Channel_Head_002334",
+        "dense:Channel_Head_002335",
+        "dense:Channel_Head_002336"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_087.webp",
+      "title": "Extended Part IV · Inverse Rendering (87/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002337",
+        "dense:Channel_Head_002338",
+        "dense:Channel_Head_002497",
+        "dense:Channel_Head_002498"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_088.webp",
+      "title": "Extended Part IV · Inverse Rendering (88/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002499",
+        "dense:Channel_Head_002500",
+        "dense:Channel_Head_002501",
+        "dense:Channel_Head_002574"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_089.webp",
+      "title": "Extended Part IV · Inverse Rendering (89/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002575",
+        "dense:Channel_Head_002576",
+        "dense:Channel_Head_002577",
+        "dense:Channel_Head_002578"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_090.webp",
+      "title": "Extended Part IV · Inverse Rendering (90/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002650",
+        "dense:Channel_Head_002653",
+        "dense:Channel_Head_002654",
+        "dense:Channel_Head_002655"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_091.webp",
+      "title": "Extended Part IV · Inverse Rendering (91/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002727",
+        "dense:Channel_Head_002728",
+        "dense:Channel_Head_002729",
+        "dense:Channel_Head_002731"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_092.webp",
+      "title": "Extended Part IV · Inverse Rendering (92/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002732",
+        "dense:Channel_Head_002804",
+        "dense:Channel_Head_002805",
+        "dense:Channel_Head_002806"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_093.webp",
+      "title": "Extended Part IV · Inverse Rendering (93/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002807",
+        "dense:Channel_Head_002809",
+        "dense:Channel_Head_002881",
+        "dense:Channel_Head_002882"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_094.webp",
+      "title": "Extended Part IV · Inverse Rendering (94/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002883",
+        "dense:Channel_Head_002884",
+        "dense:Channel_Head_002885",
+        "dense:Channel_Head_002886"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_095.webp",
+      "title": "Extended Part IV · Inverse Rendering (95/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002958",
+        "dense:Channel_Head_002959",
+        "dense:Channel_Head_002960",
+        "dense:Channel_Head_002961"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_096.webp",
+      "title": "Extended Part IV · Inverse Rendering (96/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_002962",
+        "dense:Channel_Head_002963",
+        "dense:Channel_Head_003005"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_097.webp",
+      "title": "Extended Part IV · Inverse Rendering (97/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_003006",
+        "dense:Channel_Head_003007",
+        "dense:Channel_Head_003008"
+      ]
+    },
+    {
+      "asset": "extended_part_iv_sheet_098.webp",
+      "title": "Extended Part IV · Inverse Rendering (98/98)",
+      "part": "Extended Part IV",
+      "category": "Inverse Rendering",
+      "kind": "task_sheet",
+      "tasks": [
+        "dense:Channel_Head_003009",
+        "dense:Channel_Head_003011",
+        "dense:Channel_Head_003012"
+      ]
+    }
+  ]
+}

@@ -20,14 +20,20 @@ Use **Random** to shuffle the entire current inventory. Select it again, or pres
       <button type="button" data-group-mode="interface" aria-pressed="false">By four interfaces</button>
       <button type="button" data-group-mode="random" aria-pressed="false">Random</button>
     </div>
-    <label class="task-list-trained-filter">
-      <input type="checkbox" data-trained-only checked>
-      Trained tasks only
-    </label>
-    <div class="task-list-actions">
-      <button type="button" data-randomize hidden>Shuffle</button>
-      <button type="button" data-expand-all aria-pressed="true">Expand all</button>
-      <button type="button" data-collapse-all aria-pressed="false">Collapse all</button>
+    <div class="task-list-toolbar-secondary">
+      <label class="task-list-trained-filter">
+        <input type="checkbox" data-trained-only checked>
+        Trained tasks only
+      </label>
+      <label class="task-list-trained-filter">
+        <input type="checkbox" data-paper-only>
+        Paper qualitative examples only
+      </label>
+      <div class="task-list-actions">
+        <button type="button" data-randomize hidden>Shuffle</button>
+        <button type="button" data-expand-all aria-pressed="true">Expand all</button>
+        <button type="button" data-collapse-all aria-pressed="false">Collapse all</button>
+      </div>
     </div>
   </div>
   <div class="task-list-status" role="status">Loading task registry…</div>
@@ -49,6 +55,7 @@ Use **Random** to shuffle the entire current inventory. Select it again, or pres
   const status = root.querySelector('.task-list-status');
   const groupsHost = root.querySelector('.task-list-groups');
   const trainedOnly = root.querySelector('[data-trained-only]');
+  const paperOnly = root.querySelector('[data-paper-only]');
   const modeButtons = [...root.querySelectorAll('[data-group-mode]')];
   const randomizeButton = root.querySelector('[data-randomize]');
   const expandAllButton = root.querySelector('[data-expand-all]');
@@ -158,13 +165,16 @@ Use **Random** to shuffle the entire current inventory. Select it again, or pres
       description.append(line);
     });
     row.append(head, route, interfaceLine, description);
-    if (task.qualitative_example) {
+    if (
+      task.qualitative_example
+      && (!paperOnly.checked || task.qualitative_example.source === 'paper')
+    ) {
       const example = document.createElement('figure');
       example.className = 'task-list-example';
       const caption = document.createElement('figcaption');
       caption.textContent = 'Qualitative example';
       const image = document.createElement('img');
-      image.src = `${task.qualitative_example.asset}?v=20261203-encoding`;
+      image.src = `${task.qualitative_example.asset}?v=20261206-semantic-legends`;
       image.alt = task.qualitative_example.alt;
       image.loading = 'lazy';
       image.decoding = 'async';
@@ -238,6 +248,9 @@ Use **Random** to shuffle the entire current inventory. Select it again, or pres
         ? `Showing ${trainedCount.toLocaleString()} tasks with direct training evidence.`
         : `Showing all ${visible.length.toLocaleString()} configured routes; ${trainedCount.toLocaleString()} have direct training evidence.`;
     }
+    if (paperOnly.checked) {
+      status.textContent += ' Images are limited to the paper qualitative examples.';
+    }
     syncExpansionControls();
   }
 
@@ -248,6 +261,7 @@ Use **Random** to shuffle the entire current inventory. Select it again, or pres
     render();
   }));
   trainedOnly.addEventListener('change', render);
+  paperOnly.addEventListener('change', render);
   randomizeButton.addEventListener('click', render);
   expandAllButton.addEventListener('click', () => {
     groupsHost.querySelectorAll('details').forEach(details => { details.open = true; });

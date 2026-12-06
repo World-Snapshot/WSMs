@@ -3,7 +3,8 @@
     'use strict';
 
     const root = './assets/v1/static/images/wsm_v1/results/';
-    const assetVersion = '?v=20260905-paper-current';
+    const assetVersion = '?v=20261206-extended-task-bank';
+    const extendedManifest = './assets/v1/data/extended_qualitative_overviews.json';
     const preferredColumns = {
         qualitative: 5,
         matrices: 2,
@@ -41,7 +42,7 @@
             ['postrelease_qualitative_c.jpg', 'External Comparison · Post-release Interface C'],
         ],
         matrices: [
-            ['cvpr_complete_task_tables.jpg', 'Complete CVPR Task Tables · Parts I–V'],
+            ['task_tables.jpg', 'Task Tables · Parts I–V'],
             ['evaluation_categorical_output_metrics.jpg', 'Categorical Output Metrics'],
             ['evaluation_categorical_refiner_gain.jpg', 'Categorical Refiner Results']
         ],
@@ -63,7 +64,7 @@
             if (!items) return;
             wall.style.setProperty('--wall-columns', preferredColumns[category] || Math.ceil(Math.sqrt(items.length)));
 
-            items.forEach(item => {
+            items.forEach((item, itemIndex) => {
                 const figure = document.createElement('figure');
                 const image = document.createElement('img');
                 const caption = document.createElement('figcaption');
@@ -73,6 +74,10 @@
                 image.src = root + item[0] + assetVersion;
                 image.alt = item[1];
                 image.decoding = 'async';
+                // Keep the first visible row immediate, then let the browser
+                // fetch the large qualitative bank as the reader approaches it.
+                image.loading = itemIndex < preferredColumns[category] ? 'eager' : 'lazy';
+                if (itemIndex < preferredColumns[category]) image.fetchPriority = 'high';
                 title.textContent = 'Fig. ' + item[1];
                 caption.title = item[1];
 
@@ -133,7 +138,21 @@
         });
     }
 
-    function initializeResults() {
+    async function loadExtendedQualitative() {
+        try {
+            const response = await fetch(extendedManifest, { cache: 'no-store' });
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            const manifest = await response.json();
+            const extendedItems = manifest.items.map(item => [item.asset, item.title]);
+            const insertionPoint = Math.max(groups.qualitative.length - 2, 0);
+            groups.qualitative.splice(insertionPoint, 0, ...extendedItems);
+        } catch (error) {
+            console.warn('Extended qualitative overview failed to load:', error);
+        }
+    }
+
+    async function initializeResults() {
+        await loadExtendedQualitative();
         initializeResultsWalls();
         initializeResultsGalleries();
     }

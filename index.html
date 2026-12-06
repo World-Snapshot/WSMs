@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23eef0f2%27/%3E%3Ctext x=%2716%27 y=%2726%27 font-family=%27-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif%27 font-size=%2726%27 font-weight=%27500%27 text-anchor=%27middle%27 fill=%27%23202122%27%3EW%3C/text%3E%3C/svg%3E">
     <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23eef0f2%27/%3E%3Ctext x=%2716%27 y=%2726%27 font-family=%27-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif%27 font-size=%2726%27 font-weight=%27500%27 text-anchor=%27middle%27 fill=%27%23202122%27%3EW%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="./assets/v1/static/styles.css?v=20261205-task-list-media">
+    <link rel="stylesheet" href="./assets/v1/static/styles.css?v=20261206-summary-banner">
     <link rel="stylesheet" href="./assets/v1/static/cite-button.css">
     <link rel="stylesheet" href="./assets/version-selector.css?v=20260825-v4">
 </head>
@@ -101,6 +101,12 @@
     </nav>
 
     <div class="hero-banner" id="title">
+        <aside class="announcement-banner" id="project-summary-announcement" aria-label="Project summary">
+            <p><i class="fas fa-lightbulb announcement-emoji" aria-hidden="true"></i>
+                <strong>Simply put,</strong> this work quantifies what modalities share and how they differ, enabling <a href="#qualitative-results">task-level</a> linear expansion around a selected backbone, prediction of expansion outcomes before training, and guided modality-unified training. We first conducted experiments in the <strong class="announcement-award">visual domain</strong>.
+            </p>
+            <button class="announcement-close" type="button" aria-label="Dismiss project summary" title="Dismiss project summary">&times;</button>
+        </aside>
         <div class="qualitative-ribbon" aria-hidden="true">
             <div class="qualitative-ribbon-track">
                 <div class="qualitative-ribbon-group">
@@ -234,6 +240,7 @@
 
             <section id="qualitative-results" class="project-section">
                 <h2>Representative Qualitative</h2>
+                <p>Each image presents approximately four to seven tasks. Each task has different inputs and outputs. Together, they constitute thousands of real tasks composed of Text, RGB, and World Information, rather than application scenarios.</p>
                 <div class="results-wall" data-results-wall="qualitative"></div>
             </section>
 
@@ -243,9 +250,9 @@
                     <div class="links results-item-tabs" aria-label="Matrix and metric figures"></div>
                     <figure class="showcase-card results-stage">
                         <button type="button" class="results-arrow results-arrow-prev" data-results-prev aria-label="Previous figure">&#9664;</button>
-                        <div class="results-stage-link"><img class="results-stage-image" src="./assets/v1/static/images/wsm_v1/results/cvpr_complete_task_tables.jpg?v=20260905-paper-current" alt="Complete CVPR Task Tables · Parts I–V"></div>
+                        <div class="results-stage-link"><img class="results-stage-image" src="./assets/v1/static/images/wsm_v1/results/task_tables.jpg?v=20260905-paper-current" alt="Task Tables · Parts I–V"></div>
                         <button type="button" class="results-arrow results-arrow-next" data-results-next aria-label="Next figure">&#9654;</button>
-                        <figcaption><strong class="results-stage-title">Fig. Complete CVPR Task Tables · Parts I–V</strong> <span class="results-stage-counter">1 / 3</span></figcaption>
+                        <figcaption><strong class="results-stage-title">Fig. Task Tables · Parts I–V</strong> <span class="results-stage-counter">1 / 3</span></figcaption>
                     </figure>
                 </div>
             </section>
@@ -899,6 +906,7 @@
     </script>
 
     <script src="./assets/v1/static/results-gallery.js"></script>
+    <script src="./assets/v1/static/announcement.js?v=20261206-summary-banner"></script>
     <script src="./assets/v1/static/image-viewer.js?v=20261205-inline-logo-optout"></script>
     <script src="./assets/v1/static/cite-button.js"></script>
 </body>

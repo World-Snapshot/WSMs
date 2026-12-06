@@ -12,7 +12,8 @@
 [[WebUI]](https://github.com/World-Snapshot/ControlWorld) |
 [[World Snapshot Graphics]](https://github.com/World-Snapshot/wsg) |
 [[Organization]](https://github.com/World-Snapshot) |
-[[Live Demo]](https://huggingface.co/spaces/FangSen9000/WSM-ControlWorld)
+[[Live Demo on HF Space]](https://huggingface.co/spaces/FangSen9000/WSM-ControlWorld) |
+[[Live Demo on HF ZeroGPU]](https://huggingface.co/spaces/FangSen9000/WSM-ZeroGPU)
 
 World Snapshot Models (WSMs) are an ideal world model designed to **unify, expand, and ultimately transcend Computer Vision**. The first version is WSM v1, codename Augustus.
 
@@ -32,10 +33,12 @@ Then, at the end of 2024, we discovered the [Unified Law for Visual Tasks](https
 | Can transcend the original field and form new research | **Yes** | **Yes** |
 | Chains of Visual Thought / Chains of Thought | **Yes** | **Yes** |
 
-## News
+## Selected News
 
 - **2026.11.21:** We have consolidated WSM v1 into a single 43 GB model file with roughly 18 billion parameters. Training checkpoints, optimizer states, and logs are now hosted separately as [Post-training Materials](https://huggingface.co/World-Snapshot/WSM_v1-Training-Resources), and `wsms`, `WSMPipeline`, and ControlWorld have been updated. Please [report any migration issues](https://github.com/World-Snapshot/WSMs/issues).
 - **2026.11.18:** 🎉🎉 We have fully open-sourced everything, including paper, code, data, documentation, WebUI, Live Demo, Training state file, one-click installation via Pip/Pipeline, evaluation scripts, and even training logs.  Enjoy it!
+
+--> [All News](https://world-snapshot.github.io/WSMs/?page=news.md)
 
 ## WSM v1
 

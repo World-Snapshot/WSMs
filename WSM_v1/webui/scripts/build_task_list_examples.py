@@ -26,6 +26,9 @@ OUTPUT_ROOT = (
 )
 OUTPUT_INDEX = REPO_ROOT / "assets/v1/data/task_examples.json"
 PUBLIC_ROOT = "assets/v1/static/images/wsm_v1/task_examples"
+CURATED_CARD_ROOT = (
+    PROJECT_ROOT / "debug/missing_qualitative_test8/task_list_cards"
+)
 
 PANEL_SIZE = 320
 LABEL_HEIGHT = 34
@@ -163,6 +166,14 @@ def render_row(gallery, record: dict, destination: Path) -> None:
     canvas.save(destination, format="WEBP", quality=88, method=6)
 
 
+def publish_curated_card(source: Path, destination: Path) -> None:
+    """Publish a human-approved Task card without rebuilding its four panels."""
+    with Image.open(source) as opened:
+        card = opened.convert("RGB")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    card.save(destination, format="WEBP", quality=90, method=6)
+
+
 def main() -> None:
     gallery = load_gallery_module()
     manifest = json.loads(GALLERY_MANIFEST.read_text(encoding="utf-8"))
@@ -185,10 +196,34 @@ def main() -> None:
                 f"Qualitative evaluation for {identifier}: input, prediction, "
                 "ground truth, and encoding annotation"
             ),
+            "source": "paper",
         }
 
     if len(index) != 131:
-        raise RuntimeError(f"Expected 131 unique qualitative tasks, found {len(index)}")
+        raise RuntimeError(
+            f"Expected 131 paper qualitative tasks before curated cards, found {len(index)}"
+        )
+
+    # Only top-level cards have passed human review. Deliberately ignore the
+    # candidates/, needs_review/, and excluded/ subdirectories so every task
+    # remains listed while unsuitable images remain unpublished.
+    for source in sorted(CURATED_CARD_ROOT.glob("Task_*.png")):
+        try:
+            head_index = int(source.stem.rsplit("_", 1)[1])
+        except (IndexError, ValueError) as error:
+            raise RuntimeError(f"Invalid curated Task card name: {source}") from error
+        identifier = f"dense:Channel_Head_{head_index:06d}"
+        filename = identifier.replace(":", "_") + ".webp"
+        publish_curated_card(source, OUTPUT_ROOT / filename)
+        index[identifier] = {
+            "asset": f"{PUBLIC_ROOT}/{filename}",
+            "alt": (
+                f"Qualitative evaluation for {identifier}: input, prediction, "
+                "ground truth, and encoding annotation"
+            ),
+            "source": "curated",
+        }
+
     OUTPUT_INDEX.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_INDEX.write_text(
         json.dumps(index, ensure_ascii=False, indent=2) + "\n",
