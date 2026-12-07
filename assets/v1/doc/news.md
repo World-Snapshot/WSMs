@@ -1,7 +1,9 @@
 ## News
 
+- **2026 Dec 6:** Tutorial 2, ["Visual Emergence and Visual Chains of Thought"](https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_02_visual_emergence_and_visual_chains_of_thought.md), is now available.
 - **2026 Dec 5:** We expanded the [Task List](?page=task_list.md) with qualitative visualizations for approximately 880 visual tasks, making the breadth of WSM's trained capabilities easier to explore.
 - **2026 Dec 1:** Our work was reported by China's top-tier media <img class="news-media-logo" src="../static/images/media/xinzhiyuan.jpg" alt="新智元" title="新智元"><img class="news-media-logo" src="../static/images/media/52cv.jpg" alt="我爱计算机视觉" title="我爱计算机视觉">, whose readers are almost all researchers.
+- **2026 Nov 24:** Tutorial 1, ["Visual-Task Unification and World Snapshot Models (A Complete Introduction)"](https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_01_complete_introduction.md), was published.
 - **2026 Nov 21:** We have consolidated WSM v1 into a single 43 GB model file with roughly 18 billion parameters. Training checkpoints, optimizer states, and logs are now hosted separately as [Post-training Materials](https://huggingface.co/World-Snapshot/WSM_v1-Training-Resources), and `wsms`, `WSMPipeline`, and ControlWorld have been updated. Please [report any migration issues](https://github.com/World-Snapshot/WSMs/issues).
 - **2026 Nov 18:** 🎉🎉 We have fully open-sourced everything of WSMs, including paper, code, data, documentation, WebUI, Live Demo, Training state file, one-click installation via Pip/Pipeline, evaluation scripts, and even training logs. Enjoy it!
 - **2025 Feb 7:** Guideline ["Model Design Guideline Memo"](https://world-snapshot.github.io/doc/index.html?page=S6_materials/01_guideline.md) completed.
