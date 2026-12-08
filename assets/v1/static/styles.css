@@ -1361,11 +1361,18 @@ fn:hover::before {
 .paper-cover-panel,
 .showcase-card {
     margin: 0;
-    overflow: hidden;
     background: #fff;
     border: 1px solid #d8dee4;
     border-radius: 8px;
     box-shadow: 0 3px 14px rgba(31, 35, 40, 0.08);
+}
+
+.paper-cover-panel {
+    overflow: visible;
+}
+
+.showcase-card {
+    overflow: hidden;
 }
 
 .paper-cover-panel img,
@@ -1373,6 +1380,10 @@ fn:hover::before {
     display: block;
     width: 100%;
     height: auto;
+}
+
+.paper-cover-panel img {
+    border-radius: 8px 8px 0 0;
 }
 
 .results-stage {
