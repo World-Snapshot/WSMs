@@ -1,5 +1,6 @@
 ## News
 
+- **2026 Dec 8:** Tutorial 4, ["Predicting Modality-Expansion Training Outcomes Before Training"](https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_04_predicting_expansion_training_before_training.md), is now available.
 - **2026 Dec 6:** Tutorial 2, ["Visual Emergence and Visual Chains of Thought"](https://world-snapshot.github.io/doc/?page=S3_get_start/tutorial_02_visual_emergence_and_visual_chains_of_thought.md), is now available.
 - **2026 Dec 5:** We expanded the [Task List](?page=task_list.md) with qualitative visualizations for approximately 880 visual tasks, making the breadth of WSM's trained capabilities easier to explore.
 - **2026 Dec 1:** Our work was reported by China's top-tier media <img class="news-media-logo" src="../static/images/media/xinzhiyuan.jpg" alt="新智元" title="新智元"><img class="news-media-logo" src="../static/images/media/52cv.jpg" alt="我爱计算机视觉" title="我爱计算机视觉">, whose readers are almost all researchers.
